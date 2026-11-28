@@ -1,0 +1,431 @@
+{
+  "lindenwood:field_hockey": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2023": {
+        "file": "lindenwood_field_hockey_stats_2023.html",
+        "url": "https://lindenwoodlions.com/sports/field-hockey/stats/2023"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "lindenwood_field_hockey_roster.html",
+      "url": "https://lindenwoodlions.com/sports/field-hockey/roster"
+    }
+  },
+  "bellarmine:field_hockey": {
+    "school_name": "Bellarmine University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "bellarmine_field_hockey_stats_2025.html",
+        "url": "https://athletics.bellarmine.edu/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "bellarmine_field_hockey_roster_2025.html",
+        "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "bellarmine_field_hockey_roster.html",
+      "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://athletics.bellarmine.edu/sports/field-hockey/roster/coaches/toby-platt/1612": "bellarmine_field_hockey_coach_bio.html"
+    }
+  },
+  "vermont:field_hockey": {
+    "school_name": "University of Vermont",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "vermont_field_hockey_stats_2025.html",
+        "url": "https://uvmathletics.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "vermont_field_hockey_roster_2025.html",
+        "url": "https://uvmathletics.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "vermont_field_hockey_roster.html",
+      "url": "https://uvmathletics.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://uvmathletics.com/sports/field-hockey/roster/coaches/kate-pfeifer/3185": "vermont_field_hockey_coach_bio.html"
+    }
+  },
+  "ualbany:field_hockey": {
+    "school_name": "University at Albany",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "ualbany_field_hockey_stats_2025.html",
+        "url": "https://ualbanysports.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "ualbany_field_hockey_roster_2025.html",
+        "url": "https://ualbanysports.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "ualbany_field_hockey_roster.html",
+      "url": "https://ualbanysports.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://ualbanysports.com/sports/field-hockey/roster/coaches/phil-sykes/2516": "ualbany_field_hockey_coach_bio.html"
+    }
+  },
+  "bryant:field_hockey": {
+    "school_name": "Bryant University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "bryant_field_hockey_stats_2025.html",
+        "url": "https://bryantbulldogs.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "bryant_field_hockey_roster_2025.html",
+        "url": "https://bryantbulldogs.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "bryant_field_hockey_roster.html",
+      "url": "https://bryantbulldogs.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://bryantbulldogs.com/sports/field-hockey/roster/coaches/kellie-joyce/800": "bryant_field_hockey_coach_bio.html"
+    }
+  },
+  "monmouth:field_hockey": {
+    "school_name": "Monmouth University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "monmouth_field_hockey_stats_2025.html",
+        "url": "https://monmouthhawks.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "monmouth_field_hockey_roster_2025.html",
+        "url": "https://monmouthhawks.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "monmouth_field_hockey_roster.html",
+      "url": "https://monmouthhawks.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://monmouthhawks.com/sports/field-hockey/roster/coaches/carli-figlio/8096": "monmouth_field_hockey_coach_bio.html"
+    }
+  },
+  "shippensburg:field_hockey": {
+    "school_name": "Shippensburg University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "shippensburg_field_hockey_stats_2025.html",
+        "url": "https://shipraiders.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "shippensburg_field_hockey_roster_2025.html",
+        "url": "https://shipraiders.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "shippensburg_field_hockey_roster.html",
+      "url": "https://shipraiders.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://shipraiders.com/sports/field-hockey/roster/coaches/rayell-wallace/3405": "shippensburg_field_hockey_coach_bio.html"
+    }
+  },
+  "west-chester:field_hockey": {
+    "school_name": "West Chester University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "west-chester_field_hockey_stats_2025.html",
+        "url": "https://wcupagoldenrams.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "west-chester_field_hockey_roster_2025.html",
+        "url": "https://wcupagoldenrams.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "west-chester_field_hockey_roster.html",
+      "url": "https://wcupagoldenrams.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://wcupagoldenrams.com/sports/field-hockey/roster/coaches/amy-cohen/2474": "west-chester_field_hockey_coach_bio.html"
+    }
+  },
+  "east-stroudsburg:field_hockey": {
+    "school_name": "East Stroudsburg University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "east-stroudsburg_field_hockey_stats_2025.html",
+        "url": "https://esuwarriors.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "east-stroudsburg_field_hockey_roster_2025.html",
+        "url": "https://esuwarriors.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "east-stroudsburg_field_hockey_roster.html",
+      "url": "https://esuwarriors.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://esuwarriors.com/sports/field-hockey/roster/coaches/katie-ord/1824": "east-stroudsburg_field_hockey_coach_bio.html"
+    }
+  },
+  "kutztown:field_hockey": {
+    "school_name": "Kutztown University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "kutztown_field_hockey_stats_2025.html",
+        "url": "https://kubears.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "kutztown_field_hockey_roster_2025.html",
+        "url": "https://kubears.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "kutztown_field_hockey_roster.html",
+      "url": "https://kubears.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://kubears.com/sports/field-hockey/roster/coaches/marci-scheuing/1646": "kutztown_field_hockey_coach_bio.html"
+    }
+  },
+  "lock-haven:field_hockey": {
+    "school_name": "Lock Haven University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "lock-haven_field_hockey_stats_2025.html",
+        "url": "https://www.lockhavenathletics.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "lock-haven_field_hockey_roster_2025.html",
+        "url": "https://www.lockhavenathletics.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "lock-haven_field_hockey_roster.html",
+      "url": "https://www.lockhavenathletics.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://www.lockhavenathletics.com/sports/field-hockey/coaches": "lock-haven_field_hockey_coaches.html"
+    }
+  },
+  "stevenson:field_hockey": {
+    "school_name": "Stevenson University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "stevenson_field_hockey_stats_2025.html",
+        "url": "https://gomustangsports.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "stevenson_field_hockey_roster_2025.html",
+        "url": "https://gomustangsports.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "stevenson_field_hockey_roster.html",
+      "url": "https://gomustangsports.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://gomustangsports.com/sports/field-hockey/roster/coaches/morgan-conti/1014": "stevenson_field_hockey_coach_bio.html"
+    }
+  },
+  "tufts:field_hockey": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "tufts_field_hockey_stats_2025.html",
+        "url": "https://gotuftsjumbos.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "tufts_field_hockey_roster_2025.html",
+        "url": "https://gotuftsjumbos.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "tufts_field_hockey_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://gotuftsjumbos.com/sports/field-hockey/roster/coaches/tina-mattera/1363": "tufts_field_hockey_coach_bio.html"
+    }
+  },
+  "gettysburg:field_hockey": {
+    "school_name": "Gettysburg College",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "gettysburg_field_hockey_stats_2025.html",
+        "url": "https://gettysburgsports.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "gettysburg_field_hockey_roster_2025.html",
+        "url": "https://gettysburgsports.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "gettysburg_field_hockey_roster.html",
+      "url": "https://gettysburgsports.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://gettysburgsports.com/sports/field-hockey/roster/coaches/sara-redington/3187": "gettysburg_field_hockey_coach_bio.html"
+    }
+  },
+  "dickinson:field_hockey": {
+    "school_name": "Dickinson College",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "dickinson_field_hockey_stats_2025.html",
+        "url": "https://dickinsonathletics.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "dickinson_field_hockey_roster_2025.html",
+        "url": "https://dickinsonathletics.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "dickinson_field_hockey_roster.html",
+      "url": "https://dickinsonathletics.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://dickinsonathletics.com/sports/field-hockey/roster/coaches/maggie-sohns/760": "dickinson_field_hockey_coach_bio.html"
+    }
+  },
+  "york-pa:field_hockey": {
+    "school_name": "York College of Pennsylvania",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "york-pa_field_hockey_stats_2025.html",
+        "url": "https://ycpspartans.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "york-pa_field_hockey_roster_2025.html",
+        "url": "https://ycpspartans.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "york-pa_field_hockey_roster.html",
+      "url": "https://ycpspartans.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://ycpspartans.com/sports/field-hockey/roster/coaches/katie-fost/782": "york-pa_field_hockey_coach_bio.html"
+    }
+  },
+  "ursinus-college:field_hockey": {
+    "school_name": "Ursinus College",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "ursinus-college_field_hockey_stats_2025.html",
+        "url": "https://ursinusathletics.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "ursinus-college_field_hockey_roster_2025.html",
+        "url": "https://ursinusathletics.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "ursinus-college_field_hockey_roster.html",
+      "url": "https://ursinusathletics.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://ursinusathletics.com/sports/field-hockey/coaches": "ursinus-college_field_hockey_coaches.html"
+    }
+  },
+  "concordia-university-wisconsin:field_hockey": {
+    "school_name": "Concordia University Wisconsin",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "concordia-university-wisconsin_field_hockey_stats_2025.html",
+        "url": "https://cuwfalcons.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "concordia-university-wisconsin_field_hockey_roster_2025.html",
+        "url": "https://cuwfalcons.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "concordia-university-wisconsin_field_hockey_roster.html",
+      "url": "https://cuwfalcons.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://cuwfalcons.com/sports/field-hockey/roster/coaches/samantha-schoessow/778": "concordia-university-wisconsin_field_hockey_coach_bio.html"
+    }
+  },
+  "american-university:field_hockey": {
+    "school_name": "American University",
+    "captured_at": "2026-11-28T20:52:28.939896+00:00",
+    "stats": {
+      "2025": {
+        "file": "american-university_field_hockey_stats_2025.html",
+        "url": "https://aueagles.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "american-university_field_hockey_roster_2025.html",
+        "url": "https://aueagles.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "american-university_field_hockey_roster.html",
+      "url": "https://aueagles.com/sports/field-hockey/roster"
+    },
+    "pages": {
+      "https://aueagles.com/sports/field-hockey/roster/coaches/steve-jennings/1013": "american-university_field_hockey_coach_bio.html"
+    }
+  }
+}
