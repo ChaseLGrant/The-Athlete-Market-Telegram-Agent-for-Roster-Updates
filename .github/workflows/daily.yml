@@ -24,7 +24,7 @@ on:
       sport:
         description: "Sport (all = every sport, one after another)"
         type: choice
-        options: [all, baseball, softball, mens_basketball, womens_basketball, mens_soccer, womens_soccer, womens_volleyball, football]
+        options: [all, baseball, softball, mens_basketball, womens_basketball, mens_soccer, womens_soccer, womens_volleyball, football, mens_volleyball, mens_lacrosse, womens_lacrosse, mens_ice_hockey, womens_ice_hockey, field_hockey, mens_tennis, womens_tennis]
         default: all
 
 env:
@@ -42,6 +42,16 @@ env:
   TELEGRAM_MSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_MSOC_CHANNEL_ID || secrets.TELEGRAM_SOCCER }}
   TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID }}
   TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID }}
+  # Phase 2 sports (2026-11-28): each gets its OWN channel, no fallback to another sport's group. A sport with no
+  # channel secret is skipped. They also post only once live-verified and listed in ENABLED_SPORTS.
+  TELEGRAM_MVB_CHANNEL_ID: ${{ secrets.TELEGRAM_MVB_CHANNEL_ID }}
+  TELEGRAM_MLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_MLAX_CHANNEL_ID }}
+  TELEGRAM_WLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_WLAX_CHANNEL_ID }}
+  TELEGRAM_MHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_MHOCKEY_CHANNEL_ID }}
+  TELEGRAM_WHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_WHOCKEY_CHANNEL_ID }}
+  TELEGRAM_FHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_FHOCKEY_CHANNEL_ID }}
+  TELEGRAM_MTEN_CHANNEL_ID: ${{ secrets.TELEGRAM_MTEN_CHANNEL_ID }}
+  TELEGRAM_WTEN_CHANNEL_ID: ${{ secrets.TELEGRAM_WTEN_CHANNEL_ID }}
   # optional private review chat (Approve / Reject buttons)
   TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
   TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS }}
@@ -80,18 +90,37 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Find new schools (NCAA directory) and research, one sport at a time.
+  # New schools from NCAA.com's public school directory (2026-11-28; the web3.ncaa.org member API denies crawlers).
+  # Reads only ncaa.com (robots.txt allows it), never a school site; stores them in the schools table that each
+  # sport's discovery reads. Up to 120 new school pages a night; known schools cost nothing.
+  directory:
+    if: github.event_name == 'schedule' || inputs.job == 'discover' || inputs.job == 'discover-sample'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Add new schools (NCAA.com directory)
+        run: python -m app.cli refresh-directory --limit ${{ inputs.job == 'discover' && '400' || '120' }}
+
+  # Find new schools (the schools table) and research, one sport at a time.
   # Nightly: up to 40 new schools per sport. Manual "discover": the whole directory (up to 1000 per sport),
   # then research, so a newly added sport has posts ready the next morning.
   sports:
-    if: github.event_name == 'schedule' || inputs.job == 'research' || inputs.job == 'discover' || inputs.job == 'discover-sample'
+    needs: directory
+    # runs even when the directory job is skipped (research) or fails (discovery then uses the known schools)
+    if: always() && (github.event_name == 'schedule' || inputs.job == 'research' || inputs.job == 'discover' || inputs.job == 'discover-sample')
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
       fail-fast: false
       max-parallel: 1
       matrix:
-        sport: ${{ fromJSON((inputs.sport && inputs.sport != 'all') && format('["{0}"]', inputs.sport) || '["football","mens_basketball","womens_basketball","mens_soccer","womens_soccer","womens_volleyball","baseball","softball"]') }}
+        sport: ${{ fromJSON((inputs.sport && inputs.sport != 'all') && format('["{0}"]', inputs.sport) || '["football","mens_basketball","womens_basketball","mens_soccer","womens_soccer","womens_volleyball","baseball","softball","mens_volleyball","mens_lacrosse","womens_lacrosse","mens_ice_hockey","womens_ice_hockey","field_hockey","mens_tennis","womens_tennis"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -104,7 +133,7 @@ jobs:
           if [ -z "$DATABASE_URL" ]; then
             echo "::error::Add the DATABASE_URL (or DATA_BASE_URI) secret (Supabase connection string) first."; exit 1
           fi
-      - name: Find new schools (NCAA directory)
+      - name: Find new schools (known schools not yet checked for this sport)
         if: github.event_name == 'schedule' || inputs.job == 'discover' || inputs.job == 'discover-sample'
         run: python -m app.cli discover --sport ${{ matrix.sport }} --workers 12 --limit ${{ inputs.job == 'discover' && '1000' || inputs.job == 'discover-sample' && '16' || '40' }}
       - name: Research
@@ -129,7 +158,7 @@ jobs:
       - name: List the Telegram groups/channels the bot is in, with their chat ids (sends nothing)
         if: inputs.job == 'telegram-chats'
         run: python -m app.cli telegram-whoami
-      - name: Show what the NCAA member directory returns (reads only)
+      - name: Show a few NCAA.com directory records (reads only)
         if: inputs.job == 'discover-probe'
         env:
           CRAWLER_MIN_DELAY_SECONDS: "2"

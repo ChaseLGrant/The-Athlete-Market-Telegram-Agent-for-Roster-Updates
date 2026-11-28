@@ -1,0 +1,18 @@
+slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until field hockey is live-verified. New programs: run `python -m app.cli verify --sport field_hockey --school <slug>` first.
+lindenwood,Lindenwood University,,NCAA D1,MAC,MO,sidearm,https://lindenwoodlions.com,field-hockey,false
+bellarmine,Bellarmine University,,NCAA D1,MAC,KY,sidearm,https://athletics.bellarmine.edu,field-hockey,false
+vermont,University of Vermont,,NCAA D1,America East,VT,sidearm,https://uvmathletics.com,field-hockey,false
+ualbany,University at Albany,,NCAA D1,America East,NY,sidearm,https://ualbanysports.com,field-hockey,false
+bryant,Bryant University,,NCAA D1,America East,RI,sidearm,https://bryantbulldogs.com,field-hockey,false
+monmouth,Monmouth University,,NCAA D1,Big East,NJ,sidearm,https://monmouthhawks.com,field-hockey,false
+shippensburg,Shippensburg University,,NCAA D2,PSAC,PA,sidearm,https://shipraiders.com,field-hockey,false
+west-chester,West Chester University,,NCAA D2,PSAC,PA,sidearm,https://wcupagoldenrams.com,field-hockey,false
+east-stroudsburg,East Stroudsburg University,,NCAA D2,PSAC,PA,sidearm,https://esuwarriors.com,field-hockey,false
+kutztown,Kutztown University,,NCAA D2,PSAC,PA,sidearm,https://kubears.com,field-hockey,false
+lock-haven,Lock Haven University,,NCAA D2,PSAC,PA,sidearm,https://golhu.com,field-hockey,false
+stevenson,Stevenson University,,NCAA D3,MAC Commonwealth,MD,sidearm,https://gomustangsports.com,field-hockey,false
+tufts,Tufts University,,NCAA D3,NESCAC,MA,sidearm,https://gotuftsjumbos.com,field-hockey,false
+gettysburg,Gettysburg College,,NCAA D3,Centennial,PA,sidearm,https://gettysburgsports.com,field-hockey,false
+dickinson,Dickinson College,,NCAA D3,Centennial,PA,sidearm,https://dickinsonathletics.com,field-hockey,false
+york-pa,York College of Pennsylvania,,NCAA D3,MAC Commonwealth,PA,sidearm,https://ycpspartans.com,field-hockey,false

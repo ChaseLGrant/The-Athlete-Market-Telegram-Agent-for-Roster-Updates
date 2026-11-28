@@ -41,6 +41,13 @@ PROGRAMS_DIR = Path(__file__).resolve().parents[2] / "config" / "programs"
 
 
 # ----------------------------------------------------------------- programs
+def _host(url: str | None) -> str:
+    from urllib.parse import urlsplit
+
+    h = urlsplit(url or "").netloc.lower()
+    return h[4:] if h.startswith("www.") else h
+
+
 def sync_programs(session: Session, sport: str, path: Path | None = None) -> int:
     """Load config/programs/<sport>.csv into schools + teams (insert/update)."""
     path = path or PROGRAMS_DIR / f"{sport}.csv"
@@ -52,9 +59,35 @@ def sync_programs(session: Session, sport: str, path: Path | None = None) -> int
             if not row.get("slug") or row["slug"].startswith("#"):
                 continue
             school = session.scalar(select(School).where(School.slug == row["slug"]))
+            team = None
+            if school is None:
+                # the same site may already be known under the directory's name (e.g. found by discover): reuse that
+                # school and team instead of adding a duplicate program (2026-11-28, phase 2 seed lists)
+                h = _host(row.get("base_url"))
+                team = next((t for t in session.scalars(select(Team).where(Team.sport == sport))
+                             if h and _host(t.base_url) == h), None)
+                school = team.school if team is not None else next(
+                    (sc for sc in session.scalars(select(School).where(School.athletics_domain.is_not(None)))
+                     if h and _host(sc.athletics_domain) == h), None)
             if school is None:
                 school = School(slug=row["slug"], name=row["name"])
                 session.add(school)
+            elif school.slug != row["slug"]:
+                # known under another name: keep its name and slug, fill only what's missing
+                school.division = school.division or row.get("division") or None
+                school.state = school.state or row.get("state") or None
+                session.flush()
+                if team is None:
+                    team = session.scalar(select(Team).where(Team.school_id == school.id, Team.sport == sport))
+                if team is None:
+                    team = Team(school_id=school.id, sport=sport, adapter=row["adapter"], base_url=row["base_url"],
+                                sport_path=row.get("sport_path") or sport)
+                    session.add(team)
+                    team.active = (row.get("active", "true").strip().lower() != "false")
+                elif row.get("active", "true").strip().lower() == "true":
+                    team.active = True  # a seed row never switches off a program discovery already checked
+                n += 1
+                continue
             school.name = row["name"]
             school.short_name = row.get("short_name") or None
             school.division = row.get("division") or None

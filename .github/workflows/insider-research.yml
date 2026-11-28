@@ -88,10 +88,10 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Conferences for this sport (NCAA directory, no school sites)
+      - name: Conferences for this sport (no-op since web3.ncaa.org denies crawlers; kept for when a source returns)
         if: startsWith(matrix.shard, '0/')
         run: python -m app.cli sync-conferences --sport ${{ matrix.sport }}
-      - name: Find new schools (NCAA directory)
+      - name: Find new schools (known schools not yet checked for this sport)
         if: startsWith(matrix.shard, '0/') && (inputs.discover_limit || '40') != '0'
         run: python -m app.cli discover --sport ${{ matrix.sport }} --workers 16 --limit ${{ inputs.discover_limit || '40' }}
       - name: Research

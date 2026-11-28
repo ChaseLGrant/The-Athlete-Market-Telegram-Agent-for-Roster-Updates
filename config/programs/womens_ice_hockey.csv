@@ -1,0 +1,16 @@
+slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until women's ice hockey is live-verified. New programs: run `python -m app.cli verify --sport womens_ice_hockey --school <slug>` first.
+rit,Rochester Institute of Technology,,NCAA D1,AHA,NY,sidearm,https://ritathletics.com,womens-ice-hockey,false
+holy-cross,College of the Holy Cross,,NCAA D1,AHA,MA,sidearm,https://goholycross.com,womens-ice-hockey,false
+lindenwood,Lindenwood University,,NCAA D1,Independent,MO,sidearm,https://lindenwoodlions.com,womens-ice-hockey,false
+stonehill,Stonehill College,,NCAA D1,Independent,MA,sidearm,https://stonehillskyhawks.com,womens-ice-hockey,false
+bemidji-state,Bemidji State University,,NCAA D1,CCHA,MN,sidearm,https://bsubeavers.com,womens-ice-hockey,false
+minnesota-state,Minnesota State University,,NCAA D1,CCHA,MN,sidearm,https://msumavericks.com,womens-ice-hockey,false
+clarkson,Clarkson University,,NCAA D1,ECAC,NY,sidearm,https://clarksonathletics.com,womens-ice-hockey,false
+st-lawrence,St. Lawrence University,,NCAA D1,ECAC,NY,sidearm,https://saintsathletics.com,womens-ice-hockey,false
+adrian,Adrian College,,NCAA D3,NCHA,MI,sidearm,https://adrianbulldogs.com,womens-ice-hockey,false
+hamline,Hamline University,,NCAA D3,MIAC,MN,sidearm,https://hamlineathletics.com,womens-ice-hockey,false
+st-olaf,St. Olaf College,,NCAA D3,MIAC,MN,sidearm,https://athletics.stolaf.edu,womens-ice-hockey,false
+gustavus,Gustavus Adolphus College,,NCAA D3,MIAC,MN,sidearm,https://gogusties.com,womens-ice-hockey,false
+uw-eau-claire,UW-Eau Claire,,NCAA D3,WIAC,WI,sidearm,https://blugolds.com,womens-ice-hockey,false
+nazareth,Nazareth University,,NCAA D3,UCHC,NY,sidearm,https://nazathletics.com,womens-ice-hockey,false

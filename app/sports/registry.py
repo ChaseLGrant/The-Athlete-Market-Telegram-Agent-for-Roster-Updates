@@ -6,7 +6,7 @@ dashboard, but live publishing refuses them until someone verifies and flips the
 """
 from __future__ import annotations
 
-from app.sports import basketball, football, soccer, tennis, volleyball
+from app.sports import basketball, field_hockey, football, ice_hockey, lacrosse, soccer, tennis, volleyball
 from app.sports.base import PositionGroupSpec as P
 from app.sports.base import SignalWeights, SportConfig
 from app.sports.baseball import config as bb
@@ -81,6 +81,16 @@ def registry() -> dict[str, SportConfig]:
             # posts. Seasons are labelled "2025-26" on Sidearm tennis pages, so they use the winter label style.
             "womens_tennis": _usage("womens_tennis", "Women's Tennis", tennis, "winter", "#CollegeTennis", False),
             "mens_tennis": _usage("mens_tennis", "Men's Tennis", tennis, "winter", "#CollegeTennis", False),
+            # Phase 2 sports expansion (2026-11-28). NOT live-verified until "Verify a sport" PASSes on real schools
+            # and their pages are test fixtures. Posting is also gated by ENABLED_SPORTS and a channel secret.
+            "mens_lacrosse": _usage("mens_lacrosse", "Men's Lacrosse", lacrosse, "spring", "#CollegeLacrosse", False),
+            "womens_lacrosse": _usage("womens_lacrosse", "Women's Lacrosse", lacrosse.WOMENS, "spring", "#WLax",
+                                      False),
+            "mens_ice_hockey": _usage("mens_ice_hockey", "Men's Ice Hockey", ice_hockey, "winter", "#CollegeHockey",
+                                      False),
+            "womens_ice_hockey": _usage("womens_ice_hockey", "Women's Ice Hockey", ice_hockey, "winter",
+                                        "#WomensHockey", False),
+            "field_hockey": _usage("field_hockey", "Field Hockey", field_hockey, "fall", "#FieldHockey", False),
         }
     return _REGISTRY
 

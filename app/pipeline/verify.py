@@ -184,13 +184,13 @@ def save_pages(fetcher: RecordingFetcher, row: dict, sport: str, out_dir: Path, 
 
 
 def directory_sample(sport: str, k: int, seed: str = "verify") -> list[dict]:
-    """k schools picked at random (stable seed) from the NCAA directory, as verify rows."""
-    import random
+    """k schools picked at random (stable seed) from NCAA.com's school directory, as verify rows.
+    (Was the web3.ncaa.org member API until it began denying crawlers in 2026-11.) NCAA.com doesn't say which
+    sports a school sponsors, so some sampled schools answer 404 for the sport: those are not parsing failures."""
+    from app.pipeline.directory import sample_records
+    from app.pipeline.discover import candidates
 
-    from app.pipeline.discover import candidates, fetch_directory
-
-    cs = candidates(fetch_directory(sport))
-    return [c.row(sport) for c in random.Random(f"{seed}:{sport}").sample(cs, min(k, len(cs)))]
+    return [c.row(sport) for c in candidates(sample_records(k, seed=f"{seed}:{sport}"))]
 
 
 def run_verify(sport: str, *, school: str | None = None, save_dir: str | None = None, fetcher=None,
@@ -202,7 +202,7 @@ def run_verify(sport: str, *, school: str | None = None, save_dir: str | None = 
         try:
             rows += directory_sample(sport, from_directory)
         except Exception as e:  # noqa: BLE001 - still verify the CSV programs
-            echo(f"(couldn't read the NCAA directory: {e})")
+            echo(f"(couldn't read the NCAA.com school directory: {e})")
     if not rows:
         echo(f"No programs listed in config/programs/{sport}.csv" + (f" with slug '{school}'" if school else ""))
         return []

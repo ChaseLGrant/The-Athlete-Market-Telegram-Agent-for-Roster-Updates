@@ -23,6 +23,13 @@ SPORT_KEYS = (
     "womens_soccer",
     "womens_volleyball",
     "mens_volleyball",
+    "womens_tennis",
+    "mens_tennis",
+    "mens_lacrosse",
+    "womens_lacrosse",
+    "mens_ice_hockey",
+    "womens_ice_hockey",
+    "field_hockey",
 )
 
 
@@ -67,7 +74,9 @@ class Settings(BaseSettings):
     # --- publishing / freshness -------------------------------------------
     publish_times: str = Field(
         "baseball=09:00,football=09:15,softball=09:30,mens_basketball=09:45,"
-        "womens_basketball=10:00,mens_soccer=10:15,womens_soccer=10:30,womens_volleyball=10:45",
+        "womens_basketball=10:00,mens_soccer=10:15,womens_soccer=10:30,womens_volleyball=10:45,"
+        "mens_volleyball=11:00,mens_lacrosse=11:15,womens_lacrosse=11:30,mens_ice_hockey=11:45,"
+        "womens_ice_hockey=12:00,field_hockey=12:15,mens_tennis=12:30,womens_tennis=12:45",
         alias="PUBLISH_TIMES",
     )
     research_cron_hour: int = Field(3, alias="RESEARCH_CRON_HOUR")
@@ -148,6 +157,11 @@ class Settings(BaseSettings):
             "mens_volleyball": "MVB",
             "womens_tennis": "WTEN",
             "mens_tennis": "MTEN",
+            "mens_lacrosse": "MLAX",
+            "womens_lacrosse": "WLAX",
+            "mens_ice_hockey": "MHOCKEY",
+            "womens_ice_hockey": "WHOCKEY",
+            "field_hockey": "FHOCKEY",
         }.get(sport, sport.upper())
         return f"TELEGRAM_{short}_CHANNEL_ID"
 
