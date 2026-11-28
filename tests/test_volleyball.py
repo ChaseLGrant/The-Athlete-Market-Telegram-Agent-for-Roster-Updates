@@ -21,6 +21,7 @@ def test_grouped_header_columns():
     assert (d["dig"], d["blk"]) == (18, 31)
 
 
-def test_not_live_verified():
-    for k in ("womens_volleyball", "mens_volleyball"):
-        assert registry()[k].live_verified is False
+def test_live_verified_flags():
+    # women's: verified 2026-11-28 on 11 real schools (fixtures in tests/fixtures/sidearm_womens_volleyball)
+    assert registry()["womens_volleyball"].live_verified is True
+    assert registry()["mens_volleyball"].live_verified is False

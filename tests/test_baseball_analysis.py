@@ -120,8 +120,8 @@ def test_all_seven_sports_registered_with_own_weights():
 
     r = registry()
     seven = {"baseball", "football", "softball", "mens_basketball", "womens_basketball", "mens_soccer",
-             "womens_soccer"}
-    plus_only = {"womens_volleyball", "mens_volleyball", "womens_tennis", "mens_tennis"}  # Insider Plus, 2026-10-30
+             "womens_soccer", "womens_volleyball"}  # women's volleyball verified on real pages 2026-11-28
+    plus_only = {"mens_volleyball", "womens_tennis", "mens_tennis"}  # Insider Plus, 2026-10-30
     assert set(r) == seven | plus_only
     assert all(c.implemented and c.analyzer and c.module for c in r.values())
     # only sports checked against real live pages (with real-page fixtures) may publish live

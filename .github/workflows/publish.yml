@@ -34,11 +34,14 @@ jobs:
       TELEGRAM_BASEBALL_CHANNEL_ID: ${{ secrets.TELEGRAM_BASEBALL_CHANNEL_ID || secrets.TELEGRAM_BASEBALL }}
       TELEGRAM_SOFTBALL_CHANNEL_ID: ${{ secrets.TELEGRAM_SOFTBALL_CHANNEL_ID || secrets.TELEGRAM_SOFTBALL }}
       TELEGRAM_FOOTBALL_CHANNEL_ID: ${{ secrets.TELEGRAM_FOOTBALL_CHANNEL_ID || secrets.TELEGRAM_FOOTBALL }}
-      # one basketball group and one soccer group serve both the men's and women's feeds
+      # Men's basketball/soccer use the shared Basketball/Soccer groups. Women's basketball, soccer and volleyball get
+      # their OWN channels (2026-11-28 sports expansion): no fallback to the men's group, so a women's feed can never
+      # post into the men's channel by accident. A sport with no channel secret is skipped.
       TELEGRAM_MBB_CHANNEL_ID: ${{ secrets.TELEGRAM_MBB_CHANNEL_ID || secrets.TELEGRAM_BASKETBALL }}
-      TELEGRAM_WBB_CHANNEL_ID: ${{ secrets.TELEGRAM_WBB_CHANNEL_ID || secrets.TELEGRAM_BASKETBALL }}
+      TELEGRAM_WBB_CHANNEL_ID: ${{ secrets.TELEGRAM_WBB_CHANNEL_ID }}
       TELEGRAM_MSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_MSOC_CHANNEL_ID || secrets.TELEGRAM_SOCCER }}
-      TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID || secrets.TELEGRAM_SOCCER }}
+      TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID }}
+      TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID }}
       # optional private review chat (Approve / Reject buttons)
       TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
       TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS }}

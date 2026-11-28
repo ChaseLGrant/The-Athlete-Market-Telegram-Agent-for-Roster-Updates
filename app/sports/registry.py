@@ -70,9 +70,11 @@ def registry() -> dict[str, SportConfig]:
             "womens_basketball": _usage("womens_basketball", "Women's Basketball", basketball, "winter", "#WBB", True),
             "mens_soccer": _usage("mens_soccer", "Men's Soccer", soccer, "fall", "#CollegeSoccer", True),
             "womens_soccer": _usage("womens_soccer", "Women's Soccer", soccer, "fall", "#CollegeSoccer", True),
-            # added 2026-10-30 for Recruiting Insider Plus; NOT live-verified (research + review only)
+            # added 2026-10-30 for Recruiting Insider Plus; verified 2026-11-28 on 11 real Sidearm schools (11/11 PASS,
+            # "Verify a sport" run 46181852057; pages in tests/fixtures/sidearm_womens_volleyball)
             "womens_volleyball": _usage("womens_volleyball", "Women's Volleyball", volleyball, "fall", "#CollegeVolleyball",
-                                        False),
+                                        True),
+            # NOT live-verified (research + review only)
             "mens_volleyball": _usage("mens_volleyball", "Men's Volleyball", volleyball, "spring", "#CollegeVolleyball",
                                       False),
             # added 2026-10-30 for Recruiting Insider Plus; research + export only (RESEARCH_ONLY_SPORTS), never

@@ -56,7 +56,12 @@ research and show up for review, but they won't post live until they're verified
    mark the sport live-verified. If it says CHECK/FAIL, send the same; the log says what didn't match.
 4. Create the sport's Telegram channel, add the bot as admin, and add the secret
    (`TELEGRAM_SOFTBALL_CHANNEL_ID`, `TELEGRAM_MBB_CHANNEL_ID`, `TELEGRAM_WBB_CHANNEL_ID`,
-   `TELEGRAM_MSOC_CHANNEL_ID`, `TELEGRAM_WSOC_CHANNEL_ID` or `TELEGRAM_FOOTBALL_CHANNEL_ID`).
+   `TELEGRAM_MSOC_CHANNEL_ID`, `TELEGRAM_WSOC_CHANNEL_ID`, `TELEGRAM_WVB_CHANNEL_ID` or `TELEGRAM_FOOTBALL_CHANNEL_ID`).
+   The women's feeds (WBB, WSOC, WVB) have no fallback to the shared men's Basketball/Soccer groups: each needs its
+   own channel and secret, or it simply doesn't post. The bot is `@Tam_roster_bot`; give it only "Post Messages".
+   Then run "Daily roster intel" → `check-telegram` for that sport.
+6. Switch it on: add the sport to the repository variable `ENABLED_SPORTS` (empty = the default list in the
+   workflows), e.g. `baseball,softball,mens_basketball,mens_soccer,football,womens_basketball,womens_soccer,womens_volleyball`.
    Add the sport to the `TELEGRAM_JOIN_LINKS` variable too, e.g.
    `baseball=https://t.me/tam_baseball,softball=https://t.me/tam_softball`.
 5. In `config/programs/<sport>.csv`, set `active` to `true` for the schools that passed.

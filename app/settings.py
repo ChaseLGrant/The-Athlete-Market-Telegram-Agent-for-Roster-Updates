@@ -67,7 +67,7 @@ class Settings(BaseSettings):
     # --- publishing / freshness -------------------------------------------
     publish_times: str = Field(
         "baseball=09:00,football=09:15,softball=09:30,mens_basketball=09:45,"
-        "womens_basketball=10:00,mens_soccer=10:15,womens_soccer=10:30",
+        "womens_basketball=10:00,mens_soccer=10:15,womens_soccer=10:30,womens_volleyball=10:45",
         alias="PUBLISH_TIMES",
     )
     research_cron_hour: int = Field(3, alias="RESEARCH_CRON_HOUR")
