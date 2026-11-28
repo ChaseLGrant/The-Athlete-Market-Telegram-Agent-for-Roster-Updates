@@ -1,0 +1,52 @@
+{
+  "lenoir-rhyne:mens_lacrosse": {
+    "school_name": "Lenoir-Rhyne University",
+    "captured_at": "2026-11-28T20:52:36.418067+00:00",
+    "stats": {
+      "2026": {
+        "file": "lenoir-rhyne_mens_lacrosse_stats_2026.html",
+        "url": "https://lrbears.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "lenoir-rhyne_mens_lacrosse_roster.html",
+      "url": "https://lrbears.com/sports/mens-lacrosse/roster"
+    }
+  },
+  "tufts:mens_lacrosse": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:36.418067+00:00",
+    "stats": {
+      "2026": {
+        "file": "tufts_mens_lacrosse_stats_2026.html",
+        "url": "https://gotuftsjumbos.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "tufts_mens_lacrosse_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/mens-lacrosse/roster"
+    }
+  },
+  "le-moyne:mens_lacrosse": {
+    "school_name": "Le Moyne College",
+    "captured_at": "2026-11-28T20:52:36.418067+00:00",
+    "stats": {
+      "2026": {
+        "file": "le-moyne_mens_lacrosse_stats_2026.html",
+        "url": "https://lemoynedolphins.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "le-moyne_mens_lacrosse_roster_2026.html",
+        "url": "https://lemoynedolphins.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "le-moyne_mens_lacrosse_roster.html",
+      "url": "https://lemoynedolphins.com/sports/mens-lacrosse/roster"
+    }
+  }
+}

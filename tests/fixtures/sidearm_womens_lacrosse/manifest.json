@@ -1,0 +1,57 @@
+{
+  "tufts:womens_lacrosse": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:36.136023+00:00",
+    "stats": {
+      "2026": {
+        "file": "tufts_womens_lacrosse_stats_2026.html",
+        "url": "https://gotuftsjumbos.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "tufts_womens_lacrosse_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/womens-lacrosse/roster"
+    }
+  },
+  "lenoir-rhyne:womens_lacrosse": {
+    "school_name": "Lenoir-Rhyne University",
+    "captured_at": "2026-11-28T20:52:36.136023+00:00",
+    "stats": {
+      "2026": {
+        "file": "lenoir-rhyne_womens_lacrosse_stats_2026.html",
+        "url": "https://lrbears.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lenoir-rhyne_womens_lacrosse_roster_2026.html",
+        "url": "https://lrbears.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lenoir-rhyne_womens_lacrosse_roster.html",
+      "url": "https://lrbears.com/sports/womens-lacrosse/roster"
+    }
+  },
+  "le-moyne:womens_lacrosse": {
+    "school_name": "Le Moyne College",
+    "captured_at": "2026-11-28T20:52:36.136023+00:00",
+    "stats": {
+      "2026": {
+        "file": "le-moyne_womens_lacrosse_stats_2026.html",
+        "url": "https://lemoynedolphins.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "le-moyne_womens_lacrosse_roster_2026.html",
+        "url": "https://lemoynedolphins.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "le-moyne_womens_lacrosse_roster.html",
+      "url": "https://lemoynedolphins.com/sports/womens-lacrosse/roster"
+    }
+  }
+}

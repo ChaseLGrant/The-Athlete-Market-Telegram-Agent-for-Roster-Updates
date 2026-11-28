@@ -1,6 +1,5 @@
 slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
 # Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until field hockey is live-verified. New programs: run `python -m app.cli verify --sport field_hockey --school <slug>` first.
-lindenwood,Lindenwood University,,NCAA D1,MAC,MO,sidearm,https://lindenwoodlions.com,field-hockey,false
 bellarmine,Bellarmine University,,NCAA D1,MAC,KY,sidearm,https://athletics.bellarmine.edu,field-hockey,false
 vermont,University of Vermont,,NCAA D1,America East,VT,sidearm,https://uvmathletics.com,field-hockey,false
 ualbany,University at Albany,,NCAA D1,America East,NY,sidearm,https://ualbanysports.com,field-hockey,false

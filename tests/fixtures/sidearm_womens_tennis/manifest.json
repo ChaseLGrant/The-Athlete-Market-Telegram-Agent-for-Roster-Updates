@@ -1,0 +1,62 @@
+{
+  "lindenwood:womens_tennis": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:36.114266+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "lindenwood_womens_tennis_stats_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "lindenwood_womens_tennis_roster_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "lindenwood_womens_tennis_roster.html",
+      "url": "https://lindenwoodlions.com/sports/womens-tennis/roster"
+    }
+  },
+  "carthage:womens_tennis": {
+    "school_name": "Carthage College",
+    "captured_at": "2026-11-28T20:52:36.114266+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "carthage_womens_tennis_stats_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "carthage_womens_tennis_roster_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "carthage_womens_tennis_roster.html",
+      "url": "https://athletics.carthage.edu/sports/womens-tennis/roster"
+    }
+  },
+  "mount-olive:womens_tennis": {
+    "school_name": "University of Mount Olive",
+    "captured_at": "2026-11-28T20:52:36.114266+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "mount-olive_womens_tennis_stats_2025-26.html",
+        "url": "https://umotrojans.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "mount-olive_womens_tennis_roster_2025-26.html",
+        "url": "https://umotrojans.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "mount-olive_womens_tennis_roster.html",
+      "url": "https://umotrojans.com/sports/womens-tennis/roster"
+    }
+  }
+}

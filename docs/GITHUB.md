@@ -60,11 +60,35 @@ research and show up for review, but they won't post live until they're verified
    The women's feeds (WBB, WSOC, WVB) have no fallback to the shared men's Basketball/Soccer groups: each needs its
    own channel and secret, or it simply doesn't post. The bot is `@Tam_roster_bot`; give it only "Post Messages".
    Then run "Daily roster intel" → `check-telegram` for that sport.
+   Phase 2 sports (2026-11-28), each with its OWN secret and no fallback:
+
+   | Sport key | Secret |
+   |---|---|
+   | `mens_volleyball` | `TELEGRAM_MVB_CHANNEL_ID` |
+   | `mens_lacrosse` | `TELEGRAM_MLAX_CHANNEL_ID` |
+   | `womens_lacrosse` | `TELEGRAM_WLAX_CHANNEL_ID` |
+   | `mens_ice_hockey` | `TELEGRAM_MHOCKEY_CHANNEL_ID` |
+   | `womens_ice_hockey` | `TELEGRAM_WHOCKEY_CHANNEL_ID` |
+   | `field_hockey` | `TELEGRAM_FHOCKEY_CHANNEL_ID` |
+   | `mens_tennis` | `TELEGRAM_MTEN_CHANNEL_ID` |
+   | `womens_tennis` | `TELEGRAM_WTEN_CHANNEL_ID` |
+
+   Tennis and men's volleyball are also Insider Plus research-only sports (`RESEARCH_ONLY_SPORTS`); adding them to
+   `ENABLED_SPORTS` is what lets them post to the free channel.
 6. Switch it on: add the sport to the repository variable `ENABLED_SPORTS` (empty = the default list in the
    workflows), e.g. `baseball,softball,mens_basketball,mens_soccer,football,womens_basketball,womens_soccer,womens_volleyball`.
    Add the sport to the `TELEGRAM_JOIN_LINKS` variable too, e.g.
    `baseball=https://t.me/tam_baseball,softball=https://t.me/tam_softball`.
 5. In `config/programs/<sport>.csv`, set `active` to `true` for the schools that passed.
+
+### Where new schools come from (2026-11-28)
+The NCAA member-directory API (web3.ncaa.org) denies our crawler ("Access Denied", robots.txt included), and we never
+work around a block. The nightly "Daily roster intel" run now starts with a `directory` job: `refresh-directory`
+reads NCAA.com's public school directory (www.ncaa.com/schools-index and /schools/<slug>, allowed by its robots.txt),
+adds new schools to the `schools` table (up to 120 new school pages a night), and each sport's `discover` checks
+known schools not yet checked for that sport. NCAA.com doesn't list which sports a school sponsors, so a school
+without the sport fails its site check (404) and is stored inactive. The per-sport conference is unknown for teams
+found this way (`sync-conferences` now changes nothing).
 
 GitHub pauses scheduled workflows after 60 days without a commit to the repo. If the daily
 posts stop, open Actions → "Daily roster intel" → **Enable workflow**.

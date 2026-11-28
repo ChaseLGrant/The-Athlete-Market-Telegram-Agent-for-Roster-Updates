@@ -1,0 +1,42 @@
+{
+  "rit:womens_ice_hockey": {
+    "school_name": "Rochester Institute of Technology",
+    "captured_at": "2026-11-28T20:52:36.152524+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "rit_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://ritathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "rit_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://ritathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "rit_womens_ice_hockey_roster.html",
+      "url": "https://ritathletics.com/sports/womens-ice-hockey/roster"
+    }
+  },
+  "adrian:womens_ice_hockey": {
+    "school_name": "Adrian College",
+    "captured_at": "2026-11-28T20:52:36.152524+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "adrian_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "adrian_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "adrian_womens_ice_hockey_roster.html",
+      "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/roster"
+    }
+  }
+}
