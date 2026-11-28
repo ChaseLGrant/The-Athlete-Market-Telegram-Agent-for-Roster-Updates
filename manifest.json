@@ -1,0 +1,535 @@
+{
+  "lindenwood:mens_tennis": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2023-24": {
+        "file": "lindenwood_mens_tennis_stats_2023-24.html",
+        "url": "https://lindenwoodlions.com/sports/mens-tennis/stats/2023-24"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "lindenwood_mens_tennis_roster.html",
+      "url": "https://lindenwoodlions.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://lindenwoodlions.com/sports/mens-tennis/roster/coaches/cole-stevenson/3902": "lindenwood_mens_tennis_coach_bio.html"
+    }
+  },
+  "uc-san-diego:mens_tennis": {
+    "school_name": "UC San Diego",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uc-san-diego_mens_tennis_stats_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uc-san-diego_mens_tennis_roster_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uc-san-diego_mens_tennis_roster.html",
+      "url": "https://ucsdtritons.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://ucsdtritons.com/sports/mens-tennis/roster/coaches/jake-de-vries/2137": "uc-san-diego_mens_tennis_coach_bio.html"
+    }
+  },
+  "monmouth:mens_tennis": {
+    "school_name": "Monmouth University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "monmouth_mens_tennis_stats_2025-26.html",
+        "url": "https://monmouthhawks.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "monmouth_mens_tennis_roster_2025-26.html",
+        "url": "https://monmouthhawks.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "monmouth_mens_tennis_roster.html",
+      "url": "https://monmouthhawks.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://monmouthhawks.com/sports/mens-tennis/roster/coaches/chris-leicht/8120": "monmouth_mens_tennis_coach_bio.html"
+    }
+  },
+  "lafayette:mens_tennis": {
+    "school_name": "Lafayette College",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "lafayette_mens_tennis_stats_2025-26.html",
+        "url": "https://goleopards.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "lafayette_mens_tennis_roster_2025-26.html",
+        "url": "https://goleopards.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "lafayette_mens_tennis_roster.html",
+      "url": "https://goleopards.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://goleopards.com/sports/mens-tennis/roster/coaches/robert-lebuhn/1421": "lafayette_mens_tennis_coach_bio.html"
+    }
+  },
+  "hofstra:mens_tennis": {
+    "school_name": "Hofstra University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "hofstra_mens_tennis_stats_2025-26.html",
+        "url": "https://gohofstra.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "hofstra_mens_tennis_roster_2025-26.html",
+        "url": "https://gohofstra.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "hofstra_mens_tennis_roster.html",
+      "url": "https://gohofstra.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gohofstra.com/sports/mens-tennis/roster/coaches/arielle-shuren/2736": "hofstra_mens_tennis_coach_bio.html"
+    }
+  },
+  "mount-olive:mens_tennis": {
+    "school_name": "University of Mount Olive",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "mount-olive_mens_tennis_stats_2025-26.html",
+        "url": "https://umotrojans.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "mount-olive_mens_tennis_roster_2025-26.html",
+        "url": "https://umotrojans.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "mount-olive_mens_tennis_roster.html",
+      "url": "https://umotrojans.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://umotrojans.com/sports/mens-tennis/coaches": "mount-olive_mens_tennis_coaches.html"
+    }
+  },
+  "west-chester:mens_tennis": {
+    "school_name": "West Chester University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "west-chester_mens_tennis_stats_2025-26.html",
+        "url": "https://wcupagoldenrams.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "west-chester_mens_tennis_roster_2025-26.html",
+        "url": "https://wcupagoldenrams.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "west-chester_mens_tennis_roster.html",
+      "url": "https://wcupagoldenrams.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://wcupagoldenrams.com/sports/mens-tennis/roster/coaches/tina-tharp/2493": "west-chester_mens_tennis_coach_bio.html"
+    }
+  },
+  "assumption:mens_tennis": {
+    "school_name": "Assumption University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "assumption_mens_tennis_stats_2025-26.html",
+        "url": "https://assumptiongreyhounds.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "assumption_mens_tennis_roster_2025-26.html",
+        "url": "https://assumptiongreyhounds.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "assumption_mens_tennis_roster.html",
+      "url": "https://assumptiongreyhounds.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://assumptiongreyhounds.com/sports/mens-tennis/roster/coaches/alana-wyatt/684": "assumption_mens_tennis_coach_bio.html"
+    }
+  },
+  "bentley:mens_tennis": {
+    "school_name": "Bentley University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "bentley_mens_tennis_stats_2025-26.html",
+        "url": "https://bentleyfalcons.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "bentley_mens_tennis_roster.html",
+      "url": "https://bentleyfalcons.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://bentleyfalcons.com/sports/mens-tennis/roster/coaches/courtney-gilman/496": "bentley_mens_tennis_coach_bio.html"
+    }
+  },
+  "adelphi:mens_tennis": {
+    "school_name": "Adelphi University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "adelphi_mens_tennis_stats_2025-26.html",
+        "url": "https://aupanthers.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "adelphi_mens_tennis_roster_2025-26.html",
+        "url": "https://aupanthers.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "adelphi_mens_tennis_roster.html",
+      "url": "https://aupanthers.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://aupanthers.com/sports/mens-tennis/roster/coaches/rebecca-fakas/3031": "adelphi_mens_tennis_coach_bio.html"
+    }
+  },
+  "carthage:mens_tennis": {
+    "school_name": "Carthage College",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "carthage_mens_tennis_stats_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "carthage_mens_tennis_roster_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "carthage_mens_tennis_roster.html",
+      "url": "https://athletics.carthage.edu/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://athletics.carthage.edu/sports/mens-tennis/roster/coaches/brady-lindsley/3303": "carthage_mens_tennis_coach_bio.html"
+    }
+  },
+  "elmhurst:mens_tennis": {
+    "school_name": "Elmhurst University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "elmhurst_mens_tennis_stats_2025-26.html",
+        "url": "https://elmhurstbluejays.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "elmhurst_mens_tennis_roster_2025-26.html",
+        "url": "https://elmhurstbluejays.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "elmhurst_mens_tennis_roster.html",
+      "url": "https://elmhurstbluejays.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://elmhurstbluejays.com/sports/mens-tennis/coaches": "elmhurst_mens_tennis_coaches.html"
+    }
+  },
+  "messiah:mens_tennis": {
+    "school_name": "Messiah University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "messiah_mens_tennis_stats_2025-26.html",
+        "url": "https://gomessiah.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "messiah_mens_tennis_roster_2025-26.html",
+        "url": "https://gomessiah.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "messiah_mens_tennis_roster.html",
+      "url": "https://gomessiah.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gomessiah.com/sports/mens-tennis/roster/coaches/morgan-strehlow/3482": "messiah_mens_tennis_coach_bio.html"
+    }
+  },
+  "tufts:mens_tennis": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "tufts_mens_tennis_stats_2025-26.html",
+        "url": "https://gotuftsjumbos.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "tufts_mens_tennis_roster_2025-26.html",
+        "url": "https://gotuftsjumbos.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "tufts_mens_tennis_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gotuftsjumbos.com/sports/mens-tennis/roster/coaches/karl-gregor/1370": "tufts_mens_tennis_coach_bio.html"
+    }
+  },
+  "gettysburg:mens_tennis": {
+    "school_name": "Gettysburg College",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "gettysburg_mens_tennis_stats_2025-26.html",
+        "url": "https://gettysburgsports.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "gettysburg_mens_tennis_roster_2025-26.html",
+        "url": "https://gettysburgsports.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "gettysburg_mens_tennis_roster.html",
+      "url": "https://gettysburgsports.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gettysburgsports.com/sports/mens-tennis/roster/coaches/edward-rodionov/3208": "gettysburg_mens_tennis_coach_bio.html"
+    }
+  },
+  "missouri-baptist:mens_tennis": {
+    "school_name": "Missouri Baptist University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "missouri-baptist_mens_tennis_stats_2025-26.html",
+        "url": "https://mbuspartans.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "missouri-baptist_mens_tennis_roster_2025-26.html",
+        "url": "https://mbuspartans.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "missouri-baptist_mens_tennis_roster.html",
+      "url": "https://mbuspartans.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://mbuspartans.com/sports/mens-tennis/roster/coaches/scott-goodyear/3429": "missouri-baptist_mens_tennis_coach_bio.html"
+    }
+  },
+  "indiana-tech:mens_tennis": {
+    "school_name": "Indiana Tech",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2024-25": {
+        "file": "indiana-tech_mens_tennis_stats_2024-25.html",
+        "url": "https://indianatechwarriors.com/sports/mens-tennis/stats/2024-25"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "indiana-tech_mens_tennis_roster.html",
+      "url": "https://indianatechwarriors.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://indianatechwarriors.com/sports/mens-tennis/roster/coaches/chloe-smithley/1796": "indiana-tech_mens_tennis_coach_bio.html"
+    }
+  },
+  "grand-view:mens_tennis": {
+    "school_name": "Grand View University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "grand-view_mens_tennis_stats_2025-26.html",
+        "url": "https://gvvikings.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "grand-view_mens_tennis_roster_2025-26.html",
+        "url": "https://gvvikings.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "grand-view_mens_tennis_roster.html",
+      "url": "https://gvvikings.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gvvikings.com/sports/mens-tennis/roster/coaches/jacob-redman/1474": "grand-view_mens_tennis_coach_bio.html"
+    }
+  },
+  "alfred-university:mens_tennis": {
+    "school_name": "Alfred University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "alfred-university_mens_tennis_stats_2025-26.html",
+        "url": "https://gosaxons.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "alfred-university_mens_tennis_roster_2025-26.html",
+        "url": "https://gosaxons.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "alfred-university_mens_tennis_roster.html",
+      "url": "https://gosaxons.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://gosaxons.com/sports/mens-tennis/roster/coaches/jordan-crouch/2593": "alfred-university_mens_tennis_coach_bio.html"
+    }
+  },
+  "the-university-of-southern-mississippi:mens_tennis": {
+    "school_name": "The University of Southern Mississippi",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "the-university-of-southern-mississippi_mens_tennis_stats_2025-26.html",
+        "url": "https://southernmiss.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "the-university-of-southern-mississippi_mens_tennis_roster.html",
+      "url": "https://southernmiss.com/sports/mens-tennis/roster"
+    }
+  },
+  "george-mason-university:mens_tennis": {
+    "school_name": "George Mason University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "george-mason-university_mens_tennis_roster.html",
+      "url": "https://gomason.com/sports/mens-tennis/roster"
+    }
+  },
+  "charleston-southern-university:mens_tennis": {
+    "school_name": "Charleston Southern University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "charleston-southern-university_mens_tennis_roster.html",
+      "url": "https://csusports.com/sports/mens-tennis/roster"
+    }
+  },
+  "benedict-college:mens_tennis": {
+    "school_name": "Benedict College",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "benedict-college_mens_tennis_roster.html",
+      "url": "https://benedicttigers.com/sports/mens-tennis/roster"
+    }
+  },
+  "jacksonville-state-university:mens_tennis": {
+    "school_name": "Jacksonville State University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "jacksonville-state-university_mens_tennis_stats_2025-26.html",
+        "url": "https://jaxstatesports.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "jacksonville-state-university_mens_tennis_roster.html",
+      "url": "https://jaxstatesports.com/sports/mens-tennis/roster"
+    }
+  },
+  "harding-university:mens_tennis": {
+    "school_name": "Harding University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "harding-university_mens_tennis_stats_2025-26.html",
+        "url": "https://hardingsports.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "harding-university_mens_tennis_roster_2025-26.html",
+        "url": "https://hardingsports.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "harding-university_mens_tennis_roster.html",
+      "url": "https://hardingsports.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://hardingsports.com/sports/mens-tennis/roster/coaches/craig-kirchgessner/1325": "harding-university_mens_tennis_coach_bio.html"
+    }
+  },
+  "kutztown-university:mens_tennis": {
+    "school_name": "Kutztown University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "kutztown-university_mens_tennis_roster.html",
+      "url": "https://kubears.com/sports/mens-tennis/roster"
+    }
+  },
+  "winthrop-university:mens_tennis": {
+    "school_name": "Winthrop University",
+    "captured_at": "2026-11-28T20:52:27.862789+00:00",
+    "stats": {
+      "2019-20": {
+        "file": "winthrop-university_mens_tennis_stats_2019-20.html",
+        "url": "https://winthropeagles.com/sports/mens-tennis/stats/2019-20"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "winthrop-university_mens_tennis_roster.html",
+      "url": "https://winthropeagles.com/sports/mens-tennis/roster"
+    },
+    "pages": {
+      "https://winthropeagles.com/sports/mens-tennis/roster/coaches/john-collins/1019": "winthrop-university_mens_tennis_coach_bio.html"
+    }
+  }
+}
