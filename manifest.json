@@ -1,0 +1,351 @@
+{
+  "le-moyne:mens_lacrosse": {
+    "school_name": "Le Moyne College",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "le-moyne_mens_lacrosse_stats_2026.html",
+        "url": "https://lemoynedolphins.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "le-moyne_mens_lacrosse_roster_2026.html",
+        "url": "https://lemoynedolphins.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "le-moyne_mens_lacrosse_roster.html",
+      "url": "https://lemoynedolphins.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://lemoynedolphins.com/sports/mens-lacrosse/roster/coaches/casey-powell/2273": "le-moyne_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "hofstra:mens_lacrosse": {
+    "school_name": "Hofstra University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "hofstra_mens_lacrosse_stats_2026.html",
+        "url": "https://gohofstra.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "hofstra_mens_lacrosse_roster_2026.html",
+        "url": "https://gohofstra.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "hofstra_mens_lacrosse_roster.html",
+      "url": "https://gohofstra.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gohofstra.com/sports/mens-lacrosse/roster/coaches/seth-tierney/2695": "hofstra_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "jacksonville:mens_lacrosse": {
+    "school_name": "Jacksonville University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "jacksonville_mens_lacrosse_stats_2026.html",
+        "url": "https://judolphins.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "jacksonville_mens_lacrosse_roster_2026.html",
+        "url": "https://judolphins.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "jacksonville_mens_lacrosse_roster.html",
+      "url": "https://judolphins.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://judolphins.com/sports/mens-lacrosse/roster/coaches/john-galloway/1675": "jacksonville_mens_lacrosse_coach_bio.html",
+      "https://judolphins.com/sports/mens-lacrosse/coaches": "jacksonville_mens_lacrosse_coaches.html"
+    }
+  },
+  "marist:mens_lacrosse": {
+    "school_name": "Marist University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "marist_mens_lacrosse_stats_2026.html",
+        "url": "https://goredfoxes.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "marist_mens_lacrosse_roster.html",
+      "url": "https://goredfoxes.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://goredfoxes.com/sports/mens-lacrosse/roster/coaches/dave-scarcello-15/2058": "marist_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "wagner:mens_lacrosse": {
+    "school_name": "Wagner College",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "wagner_mens_lacrosse_stats_2026.html",
+        "url": "https://wagnerathletics.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "wagner_mens_lacrosse_roster_2026.html",
+        "url": "https://wagnerathletics.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "wagner_mens_lacrosse_roster.html",
+      "url": "https://wagnerathletics.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://wagnerathletics.com/sports/mens-lacrosse/roster/coaches/will-fox/3679": "wagner_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "robert-morris:mens_lacrosse": {
+    "school_name": "Robert Morris University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "robert-morris_mens_lacrosse_stats_2026.html",
+        "url": "https://rmucolonials.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "robert-morris_mens_lacrosse_roster.html",
+      "url": "https://rmucolonials.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://rmucolonials.com/sports/mens-lacrosse/roster/coaches/craig-mcdonald/1740": "robert-morris_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "lenoir-rhyne:mens_lacrosse": {
+    "school_name": "Lenoir-Rhyne University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "lenoir-rhyne_mens_lacrosse_stats_2026.html",
+        "url": "https://lrbears.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "lenoir-rhyne_mens_lacrosse_roster.html",
+      "url": "https://lrbears.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://lrbears.com/sports/mens-lacrosse/roster/coaches/greg-paradine/1109": "lenoir-rhyne_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "adelphi:mens_lacrosse": {
+    "school_name": "Adelphi University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "adelphi_mens_lacrosse_stats_2026.html",
+        "url": "https://aupanthers.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "adelphi_mens_lacrosse_roster.html",
+      "url": "https://aupanthers.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://aupanthers.com/sports/mens-lacrosse/roster/coaches/gordon-purdie/2904": "adelphi_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "saint-leo:mens_lacrosse": {
+    "school_name": "Saint Leo University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "saint-leo_mens_lacrosse_stats_2026.html",
+        "url": "https://saintleolions.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "saint-leo_mens_lacrosse_roster_2026.html",
+        "url": "https://saintleolions.com/sports/mens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "saint-leo_mens_lacrosse_roster.html",
+      "url": "https://saintleolions.com/sports/mens-lacrosse/roster"
+    }
+  },
+  "wingate:mens_lacrosse": {
+    "school_name": "Wingate University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "wingate_mens_lacrosse_stats_2026.html",
+        "url": "https://wingatebulldogs.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "wingate_mens_lacrosse_roster.html",
+      "url": "https://wingatebulldogs.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://wingatebulldogs.com/sports/mens-lacrosse/roster/coaches/tim-boyle/3778": "wingate_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "assumption:mens_lacrosse": {
+    "school_name": "Assumption University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "assumption_mens_lacrosse_stats_2026.html",
+        "url": "https://assumptiongreyhounds.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "assumption_mens_lacrosse_roster.html",
+      "url": "https://assumptiongreyhounds.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://assumptiongreyhounds.com/sports/mens-lacrosse/roster/coaches/guy-bourdon/598": "assumption_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "tufts:mens_lacrosse": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "tufts_mens_lacrosse_stats_2026.html",
+        "url": "https://gotuftsjumbos.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "tufts_mens_lacrosse_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gotuftsjumbos.com/sports/mens-lacrosse/roster/coaches/casey-d-annolfo-06/1320": "tufts_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "stevenson:mens_lacrosse": {
+    "school_name": "Stevenson University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "stevenson_mens_lacrosse_stats_2026.html",
+        "url": "https://gomustangsports.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "stevenson_mens_lacrosse_roster.html",
+      "url": "https://gomustangsports.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gomustangsports.com/sports/mens-lacrosse/roster/coaches/paul-cantabene/951": "stevenson_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "rit:mens_lacrosse": {
+    "school_name": "Rochester Institute of Technology",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "rit_mens_lacrosse_stats_2026.html",
+        "url": "https://ritathletics.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "rit_mens_lacrosse_roster.html",
+      "url": "https://ritathletics.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://ritathletics.com/sports/mens-lacrosse/coaches": "rit_mens_lacrosse_coaches.html"
+    }
+  },
+  "gettysburg:mens_lacrosse": {
+    "school_name": "Gettysburg College",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "gettysburg_mens_lacrosse_stats_2026.html",
+        "url": "https://gettysburgsports.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "gettysburg_mens_lacrosse_roster.html",
+      "url": "https://gettysburgsports.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gettysburgsports.com/sports/mens-lacrosse/roster/coaches/peter-toner/3114": "gettysburg_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "york-pa:mens_lacrosse": {
+    "school_name": "York College of Pennsylvania",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "york-pa_mens_lacrosse_stats_2026.html",
+        "url": "https://ycpspartans.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "york-pa_mens_lacrosse_roster.html",
+      "url": "https://ycpspartans.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://ycpspartans.com/sports/mens-lacrosse/roster/coaches/brandon-childs/751": "york-pa_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "christopher-newport-university:mens_lacrosse": {
+    "school_name": "Christopher Newport University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {
+      "2026": {
+        "file": "christopher-newport-university_mens_lacrosse_stats_2026.html",
+        "url": "https://www.cnusports.com/sports/mens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "christopher-newport-university_mens_lacrosse_roster.html",
+      "url": "https://www.cnusports.com/sports/mens-lacrosse/roster"
+    },
+    "pages": {
+      "https://www.cnusports.com/sports/mens-lacrosse/roster/coaches/mikey-thompson/4028": "christopher-newport-university_mens_lacrosse_coach_bio.html"
+    }
+  },
+  "unc-charlotte:mens_lacrosse": {
+    "school_name": "UNC Charlotte",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "unc-charlotte_mens_lacrosse_roster.html",
+      "url": "https://charlotte49ers.com/sports/mens-lacrosse/roster"
+    }
+  },
+  "hardin-simmons-university:mens_lacrosse": {
+    "school_name": "Hardin-Simmons University",
+    "captured_at": "2026-11-28T20:52:20.036022+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "hardin-simmons-university_mens_lacrosse_roster.html",
+      "url": "https://hsuathletics.com/sports/mens-lacrosse/roster"
+    }
+  }
+}
