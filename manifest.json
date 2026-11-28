@@ -1,0 +1,478 @@
+{
+  "le-moyne:womens_lacrosse": {
+    "school_name": "Le Moyne College",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "le-moyne_womens_lacrosse_stats_2026.html",
+        "url": "https://lemoynedolphins.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "le-moyne_womens_lacrosse_roster_2026.html",
+        "url": "https://lemoynedolphins.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "le-moyne_womens_lacrosse_roster.html",
+      "url": "https://lemoynedolphins.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://lemoynedolphins.com/sports/womens-lacrosse/roster/coaches/liz-beville/2222": "le-moyne_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "hofstra:womens_lacrosse": {
+    "school_name": "Hofstra University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "hofstra_womens_lacrosse_stats_2026.html",
+        "url": "https://gohofstra.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "hofstra_womens_lacrosse_roster_2026.html",
+        "url": "https://gohofstra.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "hofstra_womens_lacrosse_roster.html",
+      "url": "https://gohofstra.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gohofstra.com/sports/womens-lacrosse/roster/coaches/nicole-levy/2739": "hofstra_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "jacksonville:womens_lacrosse": {
+    "school_name": "Jacksonville University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "jacksonville_womens_lacrosse_stats_2026.html",
+        "url": "https://judolphins.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "jacksonville_womens_lacrosse_roster_2026.html",
+        "url": "https://judolphins.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "jacksonville_womens_lacrosse_roster.html",
+      "url": "https://judolphins.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://judolphins.com/sports/womens-lacrosse/roster/coaches/tara-singleton/1691": "jacksonville_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "marist:womens_lacrosse": {
+    "school_name": "Marist University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "marist_womens_lacrosse_stats_2026.html",
+        "url": "https://goredfoxes.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "marist_womens_lacrosse_roster_2026.html",
+        "url": "https://goredfoxes.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "marist_womens_lacrosse_roster.html",
+      "url": "https://goredfoxes.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://goredfoxes.com/sports/womens-lacrosse/roster/coaches/keith-detelj-07/2193": "marist_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "wagner:womens_lacrosse": {
+    "school_name": "Wagner College",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "wagner_womens_lacrosse_stats_2026.html",
+        "url": "https://wagnerathletics.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "wagner_womens_lacrosse_roster_2026.html",
+        "url": "https://wagnerathletics.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "wagner_womens_lacrosse_roster.html",
+      "url": "https://wagnerathletics.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://wagnerathletics.com/sports/womens-lacrosse/roster/coaches/kelly-mcpartland/3665": "wagner_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "robert-morris:womens_lacrosse": {
+    "school_name": "Robert Morris University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "robert-morris_womens_lacrosse_stats_2026.html",
+        "url": "https://rmucolonials.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "robert-morris_womens_lacrosse_roster_2026.html",
+        "url": "https://rmucolonials.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "robert-morris_womens_lacrosse_roster.html",
+      "url": "https://rmucolonials.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://rmucolonials.com/sports/womens-lacrosse/roster/coaches/courtney-grove/1833": "robert-morris_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "lenoir-rhyne:womens_lacrosse": {
+    "school_name": "Lenoir-Rhyne University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "lenoir-rhyne_womens_lacrosse_stats_2026.html",
+        "url": "https://lrbears.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lenoir-rhyne_womens_lacrosse_roster_2026.html",
+        "url": "https://lrbears.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lenoir-rhyne_womens_lacrosse_roster.html",
+      "url": "https://lrbears.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://lrbears.com/sports/womens-lacrosse/roster/coaches/shannon-mchale/1169": "lenoir-rhyne_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "wingate:womens_lacrosse": {
+    "school_name": "Wingate University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "wingate_womens_lacrosse_stats_2026.html",
+        "url": "https://wingatebulldogs.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "wingate_womens_lacrosse_roster_2026.html",
+        "url": "https://wingatebulldogs.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "wingate_womens_lacrosse_roster.html",
+      "url": "https://wingatebulldogs.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://wingatebulldogs.com/sports/womens-lacrosse/roster/coaches/abby-wiley/3811": "wingate_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "assumption:womens_lacrosse": {
+    "school_name": "Assumption University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "assumption_womens_lacrosse_stats_2026.html",
+        "url": "https://assumptiongreyhounds.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "assumption_womens_lacrosse_roster.html",
+      "url": "https://assumptiongreyhounds.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://assumptiongreyhounds.com/sports/womens-lacrosse/roster/coaches/courtney-dincecco/603": "assumption_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "adelphi:womens_lacrosse": {
+    "school_name": "Adelphi University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "adelphi_womens_lacrosse_stats_2026.html",
+        "url": "https://aupanthers.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "adelphi_womens_lacrosse_roster.html",
+      "url": "https://aupanthers.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://aupanthers.com/sports/womens-lacrosse/roster/coaches/pat-mccabe/2924": "adelphi_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "saint-leo:womens_lacrosse": {
+    "school_name": "Saint Leo University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "saint-leo_womens_lacrosse_stats_2026.html",
+        "url": "https://saintleolions.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "saint-leo_womens_lacrosse_roster_2026.html",
+        "url": "https://saintleolions.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "saint-leo_womens_lacrosse_roster.html",
+      "url": "https://saintleolions.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://saintleolions.com/sports/womens-lacrosse/roster/coaches/caitlin-hansen/848": "saint-leo_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "tufts:womens_lacrosse": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "tufts_womens_lacrosse_stats_2026.html",
+        "url": "https://gotuftsjumbos.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "tufts_womens_lacrosse_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gotuftsjumbos.com/sports/womens-lacrosse/roster/coaches/courtney-shute/1316": "tufts_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "stevenson:womens_lacrosse": {
+    "school_name": "Stevenson University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "stevenson_womens_lacrosse_stats_2026.html",
+        "url": "https://gomustangsports.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "stevenson_womens_lacrosse_roster.html",
+      "url": "https://gomustangsports.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gomustangsports.com/sports/womens-lacrosse/roster/coaches/mike-faith/967": "stevenson_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "rit:womens_lacrosse": {
+    "school_name": "Rochester Institute of Technology",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "rit_womens_lacrosse_stats_2026.html",
+        "url": "https://ritathletics.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "rit_womens_lacrosse_roster.html",
+      "url": "https://ritathletics.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://ritathletics.com/sports/womens-lacrosse/coaches": "rit_womens_lacrosse_coaches.html"
+    }
+  },
+  "gettysburg:womens_lacrosse": {
+    "school_name": "Gettysburg College",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "gettysburg_womens_lacrosse_stats_2026.html",
+        "url": "https://gettysburgsports.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "gettysburg_womens_lacrosse_roster.html",
+      "url": "https://gettysburgsports.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gettysburgsports.com/sports/womens-lacrosse/roster/coaches/charlotte-hibbard-cunningham-/3119": "gettysburg_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "york-pa:womens_lacrosse": {
+    "school_name": "York College of Pennsylvania",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "york-pa_womens_lacrosse_stats_2026.html",
+        "url": "https://ycpspartans.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "york-pa_womens_lacrosse_roster.html",
+      "url": "https://ycpspartans.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://ycpspartans.com/sports/womens-lacrosse/roster/coaches/jen-muston/767": "york-pa_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "scad:womens_lacrosse": {
+    "school_name": "Savannah College of Art and Design",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "scad_womens_lacrosse_stats_2026.html",
+        "url": "https://scadathletics.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "scad_womens_lacrosse_roster_2026.html",
+        "url": "https://scadathletics.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "scad_womens_lacrosse_roster.html",
+      "url": "https://scadathletics.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://scadathletics.com/sports/womens-lacrosse/roster/coaches/tyler-yelken/1278": "scad_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "la-salle-university:womens_lacrosse": {
+    "school_name": "La Salle University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "la-salle-university_womens_lacrosse_stats_2026.html",
+        "url": "https://goexplorers.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "la-salle-university_womens_lacrosse_roster_2026.html",
+        "url": "https://goexplorers.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "la-salle-university_womens_lacrosse_roster.html",
+      "url": "https://goexplorers.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://goexplorers.com/sports/womens-lacrosse/roster/coaches/kirkland-lewis/2194": "la-salle-university_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "babson-college:womens_lacrosse": {
+    "school_name": "Babson College",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "babson-college_womens_lacrosse_stats_2026.html",
+        "url": "https://babsonathletics.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "babson-college_womens_lacrosse_roster_2026.html",
+        "url": "https://babsonathletics.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "babson-college_womens_lacrosse_roster.html",
+      "url": "https://babsonathletics.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://babsonathletics.com/sports/womens-lacrosse/roster/coaches/kathleen-jaeger/734": "babson-college_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "georgian-court-university:womens_lacrosse": {
+    "school_name": "Georgian Court University",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "georgian-court-university_womens_lacrosse_stats_2026.html",
+        "url": "https://gculions.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "georgian-court-university_womens_lacrosse_roster_2026.html",
+        "url": "https://gculions.com/sports/womens-lacrosse/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "georgian-court-university_womens_lacrosse_roster.html",
+      "url": "https://gculions.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://gculions.com/sports/womens-lacrosse/roster/coaches/sam-hosford/822": "georgian-court-university_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "virginia-s-college-at-wise:womens_lacrosse": {
+    "school_name": "Virginia's College at Wise",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "virginia-s-college-at-wise_womens_lacrosse_stats_2026.html",
+        "url": "https://uvawisecavs.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "virginia-s-college-at-wise_womens_lacrosse_roster.html",
+      "url": "https://uvawisecavs.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://uvawisecavs.com/sports/womens-lacrosse/roster/coaches/meghan-dennehy/2932": "virginia-s-college-at-wise_womens_lacrosse_coach_bio.html"
+    }
+  },
+  "umass-lowell:womens_lacrosse": {
+    "school_name": "UMass Lowell",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "umass-lowell_womens_lacrosse_stats_2026.html",
+        "url": "https://goriverhawks.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "umass-lowell_womens_lacrosse_roster.html",
+      "url": "https://goriverhawks.com/sports/womens-lacrosse/roster"
+    }
+  },
+  "keuka-college:womens_lacrosse": {
+    "school_name": "Keuka College",
+    "captured_at": "2026-11-28T20:52:20.806495+00:00",
+    "stats": {
+      "2026": {
+        "file": "keuka-college_womens_lacrosse_stats_2026.html",
+        "url": "https://keukaathletics.com/sports/womens-lacrosse/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "keuka-college_womens_lacrosse_roster.html",
+      "url": "https://keukaathletics.com/sports/womens-lacrosse/roster"
+    },
+    "pages": {
+      "https://keukaathletics.com/sports/womens-lacrosse/roster/coaches/courtney-lafler/291": "keuka-college_womens_lacrosse_coach_bio.html"
+    }
+  }
+}
