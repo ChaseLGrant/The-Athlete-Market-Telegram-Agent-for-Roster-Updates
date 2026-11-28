@@ -65,6 +65,15 @@ PINNED = {
         "QB   listed  4, departing  1; passing yards departing 2911.0 of 2911.0; signal 75.8 MEDIUM",
         "DB   listed 14, departing  4; tackles departing 69.0 of 80.0; signal 47.0 MEDIUM"],
     ("football", "keystone-college"): ["rushing yards departing 0.0 of 171.0"],
+    # Women's volleyball: real pages captured 2026-11-28 by "Verify a sport" (11/11 schools PASS, run 46181852057)
+    ("womens_volleyball", "csusm"): [
+        "30/30 (100%)", "OH   listed  8, departing  1; sets played departing 95.0 of 413.0; signal 19.0 MEDIUM"],
+    ("womens_volleyball", "hiram-college"): [
+        "OPP  listed  3, departing  1; sets played departing 106.0 of 115.0; signal 76.5 MEDIUM"],
+    ("womens_volleyball", "mount-saint-mary-college-new-york"): [
+        "S    listed  4, departing  2; sets played departing 167.0 of 167.0; signal 78.4 MEDIUM"],
+    ("womens_volleyball", "greensboro-college"): [
+        "40/40 (100%)", "LDS  listed  6, departing  5; sets played departing 263.0 of 353.0; signal 71.0 MEDIUM"],
 }
 
 

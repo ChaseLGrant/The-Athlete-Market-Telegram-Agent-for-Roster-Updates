@@ -1,7 +1,7 @@
 """Men's and women's volleyball: turnover measured by sets played and matches started.
 
-Added 2026-10-30 for Recruiting Insider Plus. NOT live-verified: it can research and be reviewed, but never
-posts live until `verify` passes on real schools and live_verified is flipped in registry.py.
+Added 2026-10-30 for Recruiting Insider Plus. Women's volleyball verified on 11 real schools 2026-11-28 (live_verified);
+men's volleyball is not yet: it researches and can be reviewed, but never posts live.
 
 Rosters publish OH / OPP (RS) / MB / S / L / DS. Libero and DS are one group (LDS): rosters mix the labels.
 Sidearm stats pages split players into "Individual Overall Offensive" and "... Defensive" tables with grouped

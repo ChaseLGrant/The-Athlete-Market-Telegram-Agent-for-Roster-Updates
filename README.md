@@ -9,7 +9,7 @@ Everything it infers is labeled 🔵 ROSTER OPPORTUNITY and carries:
 > Roster analysis only. This is not a confirmed recruiting opening from the coaching staff.
 
 **Status:** All seven sports are built. Baseball is verified on real pages and can post live.
-Softball, basketball (M/W), soccer (M/W) and football research and can be reviewed, but post live only
+Softball, basketball (M/W), soccer (M/W), football and women's volleyball (verified 2026-11-28) research and can be reviewed, but post live only
 after `verify` checks them on real pages (see [docs/GITHUB.md](docs/GITHUB.md#turning-on-another-sport)).
 New items can also be approved from a private Telegram chat with buttons.
 
