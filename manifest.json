@@ -1,0 +1,380 @@
+{
+  "rit:womens_ice_hockey": {
+    "school_name": "Rochester Institute of Technology",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "rit_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://ritathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "rit_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://ritathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "rit_womens_ice_hockey_roster.html",
+      "url": "https://ritathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://ritathletics.com/sports/womens-ice-hockey/coaches": "rit_womens_ice_hockey_coaches.html"
+    }
+  },
+  "holy-cross:womens_ice_hockey": {
+    "school_name": "College of the Holy Cross",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "holy-cross_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://goholycross.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "holy-cross_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://goholycross.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "holy-cross_womens_ice_hockey_roster.html",
+      "url": "https://goholycross.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://goholycross.com/sports/womens-ice-hockey/roster/coaches/katie-lachapelle/1848": "holy-cross_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "lindenwood:womens_ice_hockey": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "lindenwood_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "lindenwood_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "lindenwood_womens_ice_hockey_roster.html",
+      "url": "https://lindenwoodlions.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://lindenwoodlions.com/sports/womens-ice-hockey/roster/coaches/max-gavin/4245": "lindenwood_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "stonehill:womens_ice_hockey": {
+    "school_name": "Stonehill College",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "stonehill_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://stonehillskyhawks.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "stonehill_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://stonehillskyhawks.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "stonehill_womens_ice_hockey_roster.html",
+      "url": "https://stonehillskyhawks.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://stonehillskyhawks.com/sports/womens-ice-hockey/roster/coaches/lee-j-mirasolo/1495": "stonehill_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "bemidji-state:womens_ice_hockey": {
+    "school_name": "Bemidji State University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "bemidji-state_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://bsubeavers.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "bemidji-state_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://bsubeavers.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "bemidji-state_womens_ice_hockey_roster.html",
+      "url": "https://bsubeavers.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://bsubeavers.com/sports/womens-ice-hockey/roster/coaches/amber-fryklund/867": "bemidji-state_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "minnesota-state:womens_ice_hockey": {
+    "school_name": "Minnesota State University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "minnesota-state_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://msumavericks.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "minnesota-state_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://msumavericks.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "minnesota-state_womens_ice_hockey_roster.html",
+      "url": "https://msumavericks.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://msumavericks.com/sports/womens-ice-hockey/roster/coaches/shari-dickerman/1968": "minnesota-state_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "clarkson:womens_ice_hockey": {
+    "school_name": "Clarkson University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "clarkson_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://clarksonathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "clarkson_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://clarksonathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "clarkson_womens_ice_hockey_roster.html",
+      "url": "https://clarksonathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://clarksonathletics.com/sports/womens-ice-hockey/roster/coaches/matt-desrosiers/1260": "clarkson_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "st-lawrence:womens_ice_hockey": {
+    "school_name": "St. Lawrence University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "st-lawrence_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://saintsathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "st-lawrence_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://saintsathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "st-lawrence_womens_ice_hockey_roster.html",
+      "url": "https://saintsathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://saintsathletics.com/sports/womens-ice-hockey/roster/coaches/chris-wells/7782": "st-lawrence_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "adrian:womens_ice_hockey": {
+    "school_name": "Adrian College",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "adrian_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "adrian_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "adrian_womens_ice_hockey_roster.html",
+      "url": "https://adrianbulldogs.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://adrianbulldogs.com/sports/womens-ice-hockey/roster/coaches/chad-davis/1646": "adrian_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "hamline:womens_ice_hockey": {
+    "school_name": "Hamline University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "hamline_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "hamline_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "hamline_womens_ice_hockey_roster.html",
+      "url": "https://hamlineathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://hamlineathletics.com/sports/womens-ice-hockey/roster/coaches/jake-bobrowski/1946": "hamline_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "st-olaf:womens_ice_hockey": {
+    "school_name": "St. Olaf College",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "st-olaf_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://athletics.stolaf.edu/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "st-olaf_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://athletics.stolaf.edu/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "st-olaf_womens_ice_hockey_roster.html",
+      "url": "https://athletics.stolaf.edu/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://athletics.stolaf.edu/sports/womens-ice-hockey/roster/coaches/tracy-johnson/1666": "st-olaf_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "gustavus:womens_ice_hockey": {
+    "school_name": "Gustavus Adolphus College",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "gustavus_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://gogusties.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "gustavus_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://gogusties.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "gustavus_womens_ice_hockey_roster.html",
+      "url": "https://gogusties.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://gogusties.com/sports/womens-ice-hockey/roster/coaches/mike-carroll/1504": "gustavus_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "uw-eau-claire:womens_ice_hockey": {
+    "school_name": "UW-Eau Claire",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uw-eau-claire_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://blugolds.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uw-eau-claire_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://blugolds.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uw-eau-claire_womens_ice_hockey_roster.html",
+      "url": "https://blugolds.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://blugolds.com/sports/womens-ice-hockey/roster/coaches/jarrad-vroman/1518": "uw-eau-claire_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "nazareth:womens_ice_hockey": {
+    "school_name": "Nazareth University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "nazareth_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://nazathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "nazareth_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://nazathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "nazareth_womens_ice_hockey_roster.html",
+      "url": "https://nazathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://nazathletics.com/sports/womens-ice-hockey/roster/coaches/chris-baudo/2428": "nazareth_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "university-of-st-thomas-minn:womens_ice_hockey": {
+    "school_name": "University of St. Thomas (Minn.)",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "university-of-st-thomas-minn_womens_ice_hockey_roster.html",
+      "url": "https://tommiesports.com/sports/womens-ice-hockey/roster"
+    }
+  },
+  "plymouth-state-university:womens_ice_hockey": {
+    "school_name": "Plymouth State University",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "plymouth-state-university_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://athletics.plymouth.edu/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "plymouth-state-university_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://athletics.plymouth.edu/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "plymouth-state-university_womens_ice_hockey_roster.html",
+      "url": "https://athletics.plymouth.edu/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://athletics.plymouth.edu/sports/womens-ice-hockey/roster/coaches/ben-chipman/2720": "plymouth-state-university_womens_ice_hockey_coach_bio.html"
+    }
+  },
+  "king-s-college:womens_ice_hockey": {
+    "school_name": "King's College",
+    "captured_at": "2026-11-28T20:52:23.739982+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "king-s-college_womens_ice_hockey_stats_2025-26.html",
+        "url": "https://kingscollegeathletics.com/sports/womens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "king-s-college_womens_ice_hockey_roster_2025-26.html",
+        "url": "https://kingscollegeathletics.com/sports/womens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "king-s-college_womens_ice_hockey_roster.html",
+      "url": "https://kingscollegeathletics.com/sports/womens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://kingscollegeathletics.com/sports/womens-ice-hockey/roster/coaches/quinn-la-rock/3321": "king-s-college_womens_ice_hockey_coach_bio.html"
+    }
+  }
+}
