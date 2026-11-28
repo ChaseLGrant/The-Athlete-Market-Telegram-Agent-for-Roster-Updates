@@ -1,0 +1,256 @@
+{
+  "csusm:womens_volleyball": {
+    "school_name": "Cal State San Marcos",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "csusm_womens_volleyball_stats_2025.html",
+        "url": "https://csusmcougars.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "csusm_womens_volleyball_roster_2025.html",
+        "url": "https://csusmcougars.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "csusm_womens_volleyball_roster.html",
+      "url": "https://csusmcougars.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://csusmcougars.com/sports/womens-volleyball/roster/coaches/andrea-leonard/1065": "csusm_womens_volleyball_coach_bio.html"
+    }
+  },
+  "hillsdale-college:womens_volleyball": {
+    "school_name": "Hillsdale College",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "hillsdale-college_womens_volleyball_stats_2025.html",
+        "url": "https://hillsdalechargers.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "hillsdale-college_womens_volleyball_roster_2025.html",
+        "url": "https://hillsdalechargers.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "hillsdale-college_womens_volleyball_roster.html",
+      "url": "https://hillsdalechargers.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://hillsdalechargers.com/sports/womens-volleyball/roster/coaches/chris-gravel/543": "hillsdale-college_womens_volleyball_coach_bio.html",
+      "https://hillsdalechargers.com/sports/womens-volleyball/coaches": "hillsdale-college_womens_volleyball_coaches.html"
+    }
+  },
+  "barry-university:womens_volleyball": {
+    "school_name": "Barry University",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "barry-university_womens_volleyball_stats_2025.html",
+        "url": "https://gobarrybucs.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "barry-university_womens_volleyball_roster_2025.html",
+        "url": "https://gobarrybucs.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "barry-university_womens_volleyball_roster.html",
+      "url": "https://gobarrybucs.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://gobarrybucs.com/sports/womens-volleyball/coaches": "barry-university_womens_volleyball_coaches.html"
+    }
+  },
+  "west-texas-a-m-university:womens_volleyball": {
+    "school_name": "West Texas A&M University",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "west-texas-a-m-university_womens_volleyball_stats_2025.html",
+        "url": "https://gobuffsgo.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "west-texas-a-m-university_womens_volleyball_roster_2025.html",
+        "url": "https://gobuffsgo.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "west-texas-a-m-university_womens_volleyball_roster.html",
+      "url": "https://gobuffsgo.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://gobuffsgo.com/sports/womens-volleyball/coaches": "west-texas-a-m-university_womens_volleyball_coaches.html"
+    }
+  },
+  "lawrence-university:womens_volleyball": {
+    "school_name": "Lawrence University",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "lawrence-university_womens_volleyball_stats_2025.html",
+        "url": "https://vikings.lawrence.edu/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "lawrence-university_womens_volleyball_roster_2025.html",
+        "url": "https://vikings.lawrence.edu/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "lawrence-university_womens_volleyball_roster.html",
+      "url": "https://vikings.lawrence.edu/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://vikings.lawrence.edu/sports/womens-volleyball/roster/coaches/jeff-van-lannen/826": "lawrence-university_womens_volleyball_coach_bio.html"
+    }
+  },
+  "greensboro-college:womens_volleyball": {
+    "school_name": "Greensboro College",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "greensboro-college_womens_volleyball_stats_2025.html",
+        "url": "https://greensborocollegesports.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "greensboro-college_womens_volleyball_roster_2025.html",
+        "url": "https://greensborocollegesports.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "greensboro-college_womens_volleyball_roster.html",
+      "url": "https://greensborocollegesports.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://greensborocollegesports.com/sports/womens-volleyball/roster/coaches/dan-bozarth/2933": "greensboro-college_womens_volleyball_coach_bio.html"
+    }
+  },
+  "hiram-college:womens_volleyball": {
+    "school_name": "Hiram College",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "hiram-college_womens_volleyball_stats_2025.html",
+        "url": "https://hiramterriers.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "hiram-college_womens_volleyball_roster_2025.html",
+        "url": "https://hiramterriers.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "hiram-college_womens_volleyball_roster.html",
+      "url": "https://hiramterriers.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://hiramterriers.com/sports/womens-volleyball/roster/coaches/macy-roell/531": "hiram-college_womens_volleyball_coach_bio.html"
+    }
+  },
+  "keystone-college:womens_volleyball": {
+    "school_name": "Keystone College",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "keystone-college_womens_volleyball_stats_2025.html",
+        "url": "https://www.gokcgiants.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "keystone-college_womens_volleyball_roster_2025.html",
+        "url": "https://www.gokcgiants.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "keystone-college_womens_volleyball_roster.html",
+      "url": "https://www.gokcgiants.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://www.gokcgiants.com/sports/womens-volleyball/roster/coaches/heather-benson/1369": "keystone-college_womens_volleyball_coach_bio.html"
+    }
+  },
+  "mount-saint-mary-college-new-york:womens_volleyball": {
+    "school_name": "Mount Saint Mary College (New York)",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "mount-saint-mary-college-new-york_womens_volleyball_stats_2025.html",
+        "url": "https://msmcknights.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "mount-saint-mary-college-new-york_womens_volleyball_roster_2025.html",
+        "url": "https://msmcknights.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "mount-saint-mary-college-new-york_womens_volleyball_roster.html",
+      "url": "https://msmcknights.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://msmcknights.com/sports/womens-volleyball/roster/coaches/skylar-kellam/1125": "mount-saint-mary-college-new-york_womens_volleyball_coach_bio.html"
+    }
+  },
+  "eastern-illinois-university:womens_volleyball": {
+    "school_name": "Eastern Illinois University",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "eastern-illinois-university_womens_volleyball_stats_2025.html",
+        "url": "https://eiupanthers.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "eastern-illinois-university_womens_volleyball_roster_2025.html",
+        "url": "https://eiupanthers.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "eastern-illinois-university_womens_volleyball_roster.html",
+      "url": "https://eiupanthers.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://eiupanthers.com/sports/womens-volleyball/roster/coaches/ryan-millar/1755": "eastern-illinois-university_womens_volleyball_coach_bio.html"
+    }
+  },
+  "johnson-wales-university-charlotte:womens_volleyball": {
+    "school_name": "Johnson & Wales University Charlotte",
+    "captured_at": "2026-11-28T19:34:22.994976+00:00",
+    "stats": {
+      "2025": {
+        "file": "johnson-wales-university-charlotte_womens_volleyball_stats_2025.html",
+        "url": "https://charlotte.jwuathletics.com/sports/womens-volleyball/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "johnson-wales-university-charlotte_womens_volleyball_roster_2025.html",
+        "url": "https://charlotte.jwuathletics.com/sports/womens-volleyball/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "johnson-wales-university-charlotte_womens_volleyball_roster.html",
+      "url": "https://charlotte.jwuathletics.com/sports/womens-volleyball/roster"
+    },
+    "pages": {
+      "https://charlotte.jwuathletics.com/sports/womens-volleyball/coaches": "johnson-wales-university-charlotte_womens_volleyball_coaches.html"
+    }
+  }
+}
