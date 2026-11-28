@@ -1,0 +1,409 @@
+{
+  "lindenwood:mens_volleyball": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "lindenwood_mens_volleyball_stats_2026.html",
+        "url": "https://lindenwoodlions.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lindenwood_mens_volleyball_roster_2026.html",
+        "url": "https://lindenwoodlions.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lindenwood_mens_volleyball_roster.html",
+      "url": "https://lindenwoodlions.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://lindenwoodlions.com/sports/mens-volleyball/roster/coaches/joe-kosciw/4287": "lindenwood_mens_volleyball_coach_bio.html"
+    }
+  },
+  "uc-san-diego:mens_volleyball": {
+    "school_name": "UC San Diego",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "uc-san-diego_mens_volleyball_stats_2026.html",
+        "url": "https://ucsdtritons.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "uc-san-diego_mens_volleyball_roster.html",
+      "url": "https://ucsdtritons.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://ucsdtritons.com/sports/mens-volleyball/roster/coaches/brad-rostratter/1931": "uc-san-diego_mens_volleyball_coach_bio.html"
+    }
+  },
+  "saint-francis-pa:mens_volleyball": {
+    "school_name": "Saint Francis University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "saint-francis-pa_mens_volleyball_stats_2026.html",
+        "url": "https://sfuathletics.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "saint-francis-pa_mens_volleyball_roster_2026.html",
+        "url": "https://sfuathletics.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "saint-francis-pa_mens_volleyball_roster.html",
+      "url": "https://sfuathletics.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://sfuathletics.com/sports/mens-volleyball/roster/coaches/mike-rumbaugh/1847": "saint-francis-pa_mens_volleyball_coach_bio.html"
+    }
+  },
+  "merrimack:mens_volleyball": {
+    "school_name": "Merrimack College",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "merrimack_mens_volleyball_stats_2026.html",
+        "url": "https://merrimackathletics.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "merrimack_mens_volleyball_roster_2026.html",
+        "url": "https://merrimackathletics.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "merrimack_mens_volleyball_roster.html",
+      "url": "https://merrimackathletics.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://merrimackathletics.com/sports/mens-volleyball/roster/coaches/hayden-west-mather/1833": "merrimack_mens_volleyball_coach_bio.html"
+    }
+  },
+  "lewis:mens_volleyball": {
+    "school_name": "Lewis University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "lewis_mens_volleyball_stats_2026.html",
+        "url": "https://lewisflyers.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lewis_mens_volleyball_roster_2026.html",
+        "url": "https://lewisflyers.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lewis_mens_volleyball_roster.html",
+      "url": "https://lewisflyers.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://lewisflyers.com/sports/mens-volleyball/roster/coaches/dan-friend/3221": "lewis_mens_volleyball_coach_bio.html"
+    }
+  },
+  "mckendree:mens_volleyball": {
+    "school_name": "McKendree University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "mckendree_mens_volleyball_stats_2026.html",
+        "url": "https://mckbearcats.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "mckendree_mens_volleyball_roster_2026.html",
+        "url": "https://mckbearcats.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "mckendree_mens_volleyball_roster.html",
+      "url": "https://mckbearcats.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://mckbearcats.com/sports/mens-volleyball/roster/coaches/nickie-sanlin/3296": "mckendree_mens_volleyball_coach_bio.html"
+    }
+  },
+  "concordia-irvine:mens_volleyball": {
+    "school_name": "Concordia University Irvine",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "concordia-irvine_mens_volleyball_stats_2026.html",
+        "url": "https://cuigoldeneagles.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "concordia-irvine_mens_volleyball_roster_2026.html",
+        "url": "https://cuigoldeneagles.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "concordia-irvine_mens_volleyball_roster.html",
+      "url": "https://cuigoldeneagles.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://cuigoldeneagles.com/sports/mens-volleyball/roster/coaches/jon-girten/1787": "concordia-irvine_mens_volleyball_coach_bio.html"
+    }
+  },
+  "charleston-wv:mens_volleyball": {
+    "school_name": "University of Charleston",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "charleston-wv_mens_volleyball_stats_2026.html",
+        "url": "https://ucgoldeneagles.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "charleston-wv_mens_volleyball_roster_2026.html",
+        "url": "https://ucgoldeneagles.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "charleston-wv_mens_volleyball_roster.html",
+      "url": "https://ucgoldeneagles.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://ucgoldeneagles.com/sports/mens-volleyball/roster/coaches/robert-poole/1443": "charleston-wv_mens_volleyball_coach_bio.html"
+    }
+  },
+  "daemen:mens_volleyball": {
+    "school_name": "Daemen University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "daemen_mens_volleyball_stats_2026.html",
+        "url": "https://daemenwildcats.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "daemen_mens_volleyball_roster_2026.html",
+        "url": "https://daemenwildcats.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "daemen_mens_volleyball_roster.html",
+      "url": "https://daemenwildcats.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://daemenwildcats.com/sports/mens-volleyball/roster/coaches/sean-byron/1158": "daemen_mens_volleyball_coach_bio.html"
+    }
+  },
+  "springfield:mens_volleyball": {
+    "school_name": "Springfield College",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "springfield_mens_volleyball_stats_2026.html",
+        "url": "https://springfieldcollegepride.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "springfield_mens_volleyball_roster.html",
+      "url": "https://springfieldcollegepride.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://springfieldcollegepride.com/sports/mens-volleyball/roster/coaches/charlie-sullivan/892": "springfield_mens_volleyball_coach_bio.html"
+    }
+  },
+  "stevens:mens_volleyball": {
+    "school_name": "Stevens Institute of Technology",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "stevens_mens_volleyball_stats_2026.html",
+        "url": "https://stevensducks.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "stevens_mens_volleyball_roster.html",
+      "url": "https://stevensducks.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://stevensducks.com/sports/mens-volleyball/roster/coaches/dan-buehring/3389": "stevens_mens_volleyball_coach_bio.html"
+    }
+  },
+  "nyu:mens_volleyball": {
+    "school_name": "New York University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "nyu_mens_volleyball_stats_2026.html",
+        "url": "https://gonyuathletics.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "nyu_mens_volleyball_roster.html",
+      "url": "https://gonyuathletics.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://gonyuathletics.com/sports/mens-volleyball/roster/coaches/jose-pina/2946": "nyu_mens_volleyball_coach_bio.html"
+    }
+  },
+  "carthage:mens_volleyball": {
+    "school_name": "Carthage College",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "carthage_mens_volleyball_stats_2026.html",
+        "url": "https://athletics.carthage.edu/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "carthage_mens_volleyball_roster.html",
+      "url": "https://athletics.carthage.edu/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://athletics.carthage.edu/sports/mens-volleyball/roster/coaches/jw-kieckhefer/3220": "carthage_mens_volleyball_coach_bio.html"
+    }
+  },
+  "north-central:mens_volleyball": {
+    "school_name": "North Central College",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "north-central_mens_volleyball_stats_2026.html",
+        "url": "https://northcentralcardinals.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "north-central_mens_volleyball_roster_2026.html",
+        "url": "https://northcentralcardinals.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "north-central_mens_volleyball_roster.html",
+      "url": "https://northcentralcardinals.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://northcentralcardinals.com/sports/mens-volleyball/roster/coaches/kevin-kustura/4066": "north-central_mens_volleyball_coach_bio.html"
+    }
+  },
+  "hope-intl:mens_volleyball": {
+    "school_name": "Hope International University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "hope-intl_mens_volleyball_stats_2026.html",
+        "url": "https://hiuroyals.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "hope-intl_mens_volleyball_roster.html",
+      "url": "https://hiuroyals.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://hiuroyals.com/sports/mens-volleyball/roster/coaches/lisa-bangasser/752": "hope-intl_mens_volleyball_coach_bio.html"
+    }
+  },
+  "missouri-baptist:mens_volleyball": {
+    "school_name": "Missouri Baptist University",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "missouri-baptist_mens_volleyball_stats_2026.html",
+        "url": "https://mbuspartans.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "missouri-baptist_mens_volleyball_roster_2026.html",
+        "url": "https://mbuspartans.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "missouri-baptist_mens_volleyball_roster.html",
+      "url": "https://mbuspartans.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://mbuspartans.com/sports/mens-volleyball/roster/coaches/tom-young/3517": "missouri-baptist_mens_volleyball_coach_bio.html"
+    }
+  },
+  "indiana-tech:mens_volleyball": {
+    "school_name": "Indiana Tech",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "indiana-tech_mens_volleyball_stats_2026.html",
+        "url": "https://indianatechwarriors.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "indiana-tech_mens_volleyball_roster_2026.html",
+        "url": "https://indianatechwarriors.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "indiana-tech_mens_volleyball_roster.html",
+      "url": "https://indianatechwarriors.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://indianatechwarriors.com/sports/mens-volleyball/roster/coaches/jordan-rosenberg/2159": "indiana-tech_mens_volleyball_coach_bio.html"
+    }
+  },
+  "university-of-montana:mens_volleyball": {
+    "school_name": "University of Montana",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "university-of-montana_mens_volleyball_roster.html",
+      "url": "https://gogriz.com/sports/mens-volleyball/roster"
+    }
+  },
+  "elizabethtown-college:mens_volleyball": {
+    "school_name": "Elizabethtown College",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2026": {
+        "file": "elizabethtown-college_mens_volleyball_stats_2026.html",
+        "url": "https://etownbluejays.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "elizabethtown-college_mens_volleyball_roster.html",
+      "url": "https://etownbluejays.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://etownbluejays.com/sports/mens-volleyball/roster/coaches/lamar-fahnestock/2174": "elizabethtown-college_mens_volleyball_coach_bio.html"
+    }
+  },
+  "college-of-staten-island:mens_volleyball": {
+    "school_name": "College of Staten Island",
+    "captured_at": "2026-11-28T20:52:20.711376+00:00",
+    "stats": {
+      "2018": {
+        "file": "college-of-staten-island_mens_volleyball_stats_2018.html",
+        "url": "https://csidolphins.com/sports/mens-volleyball/stats/2018"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "college-of-staten-island_mens_volleyball_roster.html",
+      "url": "https://csidolphins.com/sports/mens-volleyball/roster"
+    },
+    "pages": {
+      "https://csidolphins.com/sports/mens-volleyball/roster/coaches/lak-wai-larry-ng/1484": "college-of-staten-island_mens_volleyball_coach_bio.html"
+    }
+  }
+}
