@@ -1,0 +1,537 @@
+{
+  "lindenwood:womens_tennis": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "lindenwood_womens_tennis_stats_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "lindenwood_womens_tennis_roster_2025-26.html",
+        "url": "https://lindenwoodlions.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "lindenwood_womens_tennis_roster.html",
+      "url": "https://lindenwoodlions.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://lindenwoodlions.com/sports/womens-tennis/roster/coaches/cole-stevenson/4271": "lindenwood_womens_tennis_coach_bio.html"
+    }
+  },
+  "uc-san-diego:womens_tennis": {
+    "school_name": "UC San Diego",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uc-san-diego_womens_tennis_stats_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uc-san-diego_womens_tennis_roster_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uc-san-diego_womens_tennis_roster.html",
+      "url": "https://ucsdtritons.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://ucsdtritons.com/sports/womens-tennis/roster/coaches/sebastian-bader/2125": "uc-san-diego_womens_tennis_coach_bio.html"
+    }
+  },
+  "monmouth:womens_tennis": {
+    "school_name": "Monmouth University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "monmouth_womens_tennis_stats_2025-26.html",
+        "url": "https://monmouthhawks.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "monmouth_womens_tennis_roster_2025-26.html",
+        "url": "https://monmouthhawks.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "monmouth_womens_tennis_roster.html",
+      "url": "https://monmouthhawks.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://monmouthhawks.com/sports/womens-tennis/roster/coaches/patrice-murray/8115": "monmouth_womens_tennis_coach_bio.html"
+    }
+  },
+  "towson:womens_tennis": {
+    "school_name": "Towson University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "towson_womens_tennis_stats_2025-26.html",
+        "url": "https://towsontigers.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "towson_womens_tennis_roster_2025-26.html",
+        "url": "https://towsontigers.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "towson_womens_tennis_roster.html",
+      "url": "https://towsontigers.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://towsontigers.com/sports/womens-tennis/roster/coaches/jamie-peterson/8772": "towson_womens_tennis_coach_bio.html"
+    }
+  },
+  "hofstra:womens_tennis": {
+    "school_name": "Hofstra University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "hofstra_womens_tennis_stats_2025-26.html",
+        "url": "https://gohofstra.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "hofstra_womens_tennis_roster_2025-26.html",
+        "url": "https://gohofstra.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "hofstra_womens_tennis_roster.html",
+      "url": "https://gohofstra.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://gohofstra.com/sports/womens-tennis/roster/coaches/fred-lemongo/2733": "hofstra_womens_tennis_coach_bio.html"
+    }
+  },
+  "mount-olive:womens_tennis": {
+    "school_name": "University of Mount Olive",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "mount-olive_womens_tennis_stats_2025-26.html",
+        "url": "https://umotrojans.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "mount-olive_womens_tennis_roster_2025-26.html",
+        "url": "https://umotrojans.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "mount-olive_womens_tennis_roster.html",
+      "url": "https://umotrojans.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://umotrojans.com/sports/womens-tennis/coaches": "mount-olive_womens_tennis_coaches.html"
+    }
+  },
+  "shippensburg:womens_tennis": {
+    "school_name": "Shippensburg University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "shippensburg_womens_tennis_stats_2025-26.html",
+        "url": "https://shipraiders.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "shippensburg_womens_tennis_roster_2025-26.html",
+        "url": "https://shipraiders.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "shippensburg_womens_tennis_roster.html",
+      "url": "https://shipraiders.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://shipraiders.com/sports/womens-tennis/roster/coaches/dylan-curtis/3468": "shippensburg_womens_tennis_coach_bio.html"
+    }
+  },
+  "west-chester:womens_tennis": {
+    "school_name": "West Chester University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "west-chester_womens_tennis_stats_2025-26.html",
+        "url": "https://wcupagoldenrams.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "west-chester_womens_tennis_roster_2025-26.html",
+        "url": "https://wcupagoldenrams.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "west-chester_womens_tennis_roster.html",
+      "url": "https://wcupagoldenrams.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://wcupagoldenrams.com/sports/womens-tennis/roster/coaches/tina-tharp/2491": "west-chester_womens_tennis_coach_bio.html"
+    }
+  },
+  "assumption:womens_tennis": {
+    "school_name": "Assumption University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "assumption_womens_tennis_stats_2025-26.html",
+        "url": "https://assumptiongreyhounds.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "assumption_womens_tennis_roster_2025-26.html",
+        "url": "https://assumptiongreyhounds.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "assumption_womens_tennis_roster.html",
+      "url": "https://assumptiongreyhounds.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://assumptiongreyhounds.com/sports/womens-tennis/roster/coaches/alana-wyatt/685": "assumption_womens_tennis_coach_bio.html"
+    }
+  },
+  "bentley:womens_tennis": {
+    "school_name": "Bentley University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "bentley_womens_tennis_stats_2025-26.html",
+        "url": "https://bentleyfalcons.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "bentley_womens_tennis_roster.html",
+      "url": "https://bentleyfalcons.com/sports/womens-tennis/roster"
+    }
+  },
+  "carthage:womens_tennis": {
+    "school_name": "Carthage College",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "carthage_womens_tennis_stats_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "carthage_womens_tennis_roster_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "carthage_womens_tennis_roster.html",
+      "url": "https://athletics.carthage.edu/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://athletics.carthage.edu/sports/womens-tennis/roster/coaches/brady-lindsley/3297": "carthage_womens_tennis_coach_bio.html"
+    }
+  },
+  "elmhurst:womens_tennis": {
+    "school_name": "Elmhurst University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "elmhurst_womens_tennis_stats_2025-26.html",
+        "url": "https://elmhurstbluejays.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "elmhurst_womens_tennis_roster_2025-26.html",
+        "url": "https://elmhurstbluejays.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "elmhurst_womens_tennis_roster.html",
+      "url": "https://elmhurstbluejays.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://elmhurstbluejays.com/sports/womens-tennis/coaches": "elmhurst_womens_tennis_coaches.html"
+    }
+  },
+  "messiah:womens_tennis": {
+    "school_name": "Messiah University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "messiah_womens_tennis_stats_2025-26.html",
+        "url": "https://gomessiah.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "messiah_womens_tennis_roster_2025-26.html",
+        "url": "https://gomessiah.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "messiah_womens_tennis_roster.html",
+      "url": "https://gomessiah.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://gomessiah.com/sports/womens-tennis/roster/coaches/morgan-strehlow/3485": "messiah_womens_tennis_coach_bio.html"
+    }
+  },
+  "tufts:womens_tennis": {
+    "school_name": "Tufts University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "tufts_womens_tennis_stats_2025-26.html",
+        "url": "https://gotuftsjumbos.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "tufts_womens_tennis_roster_2025-26.html",
+        "url": "https://gotuftsjumbos.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "tufts_womens_tennis_roster.html",
+      "url": "https://gotuftsjumbos.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://gotuftsjumbos.com/sports/womens-tennis/roster/coaches/kate-bayard/1368": "tufts_womens_tennis_coach_bio.html"
+    }
+  },
+  "gettysburg:womens_tennis": {
+    "school_name": "Gettysburg College",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "gettysburg_womens_tennis_stats_2025-26.html",
+        "url": "https://gettysburgsports.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "gettysburg_womens_tennis_roster_2025-26.html",
+        "url": "https://gettysburgsports.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "gettysburg_womens_tennis_roster.html",
+      "url": "https://gettysburgsports.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://gettysburgsports.com/sports/womens-tennis/roster/coaches/edward-rodionov/3205": "gettysburg_womens_tennis_coach_bio.html"
+    }
+  },
+  "missouri-baptist:womens_tennis": {
+    "school_name": "Missouri Baptist University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "missouri-baptist_womens_tennis_stats_2025-26.html",
+        "url": "https://mbuspartans.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "missouri-baptist_womens_tennis_roster_2025-26.html",
+        "url": "https://mbuspartans.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "missouri-baptist_womens_tennis_roster.html",
+      "url": "https://mbuspartans.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://mbuspartans.com/sports/womens-tennis/roster/coaches/scott-goodyear/3431": "missouri-baptist_womens_tennis_coach_bio.html"
+    }
+  },
+  "grand-view:womens_tennis": {
+    "school_name": "Grand View University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "grand-view_womens_tennis_stats_2025-26.html",
+        "url": "https://gvvikings.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "grand-view_womens_tennis_roster_2025-26.html",
+        "url": "https://gvvikings.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "grand-view_womens_tennis_roster.html",
+      "url": "https://gvvikings.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://gvvikings.com/sports/womens-tennis/roster/coaches/jacob-redman/1478": "grand-view_womens_tennis_coach_bio.html"
+    }
+  },
+  "unc-charlotte:womens_tennis": {
+    "school_name": "UNC Charlotte",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "unc-charlotte_womens_tennis_roster.html",
+      "url": "https://charlotte49ers.com/sports/womens-tennis/roster"
+    }
+  },
+  "university-of-missouri-st-louis:womens_tennis": {
+    "school_name": "University of Missouri-St. Louis",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "university-of-missouri-st-louis_womens_tennis_stats_2025-26.html",
+        "url": "https://umsltritons.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "university-of-missouri-st-louis_womens_tennis_roster_2025-26.html",
+        "url": "https://umsltritons.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "university-of-missouri-st-louis_womens_tennis_roster.html",
+      "url": "https://umsltritons.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://umsltritons.com/sports/womens-tennis/roster/coaches/garcian-d-cruz/1848": "university-of-missouri-st-louis_womens_tennis_coach_bio.html"
+    }
+  },
+  "university-of-south-dakota:womens_tennis": {
+    "school_name": "University of South Dakota",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "university-of-south-dakota_womens_tennis_stats_2025-26.html",
+        "url": "https://goyotes.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "university-of-south-dakota_womens_tennis_roster_2025-26.html",
+        "url": "https://goyotes.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "university-of-south-dakota_womens_tennis_roster.html",
+      "url": "https://goyotes.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://goyotes.com/sports/womens-tennis/roster/coaches/pasha-zinchenko/1773": "university-of-south-dakota_womens_tennis_coach_bio.html"
+    }
+  },
+  "missouri-southern-st-university:womens_tennis": {
+    "school_name": "Missouri Southern St. University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "missouri-southern-st-university_womens_tennis_roster.html",
+      "url": "https://mssulions.com/sports/womens-tennis/roster"
+    }
+  },
+  "hamline-university:womens_tennis": {
+    "school_name": "Hamline University",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "hamline-university_womens_tennis_stats_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "hamline-university_womens_tennis_roster_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "hamline-university_womens_tennis_roster.html",
+      "url": "https://hamlineathletics.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://hamlineathletics.com/sports/womens-tennis/roster/coaches/spencer-jones/1931": "hamline-university_womens_tennis_coach_bio.html"
+    }
+  },
+  "dartmouth-college:womens_tennis": {
+    "school_name": "Dartmouth College",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "dartmouth-college_womens_tennis_roster.html",
+      "url": "https://dartmouthsports.com/sports/womens-tennis/roster"
+    }
+  },
+  "university-of-texas-rio-grande-valley:womens_tennis": {
+    "school_name": "University of Texas Rio Grande Valley",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "university-of-texas-rio-grande-valley_womens_tennis_stats_2025-26.html",
+        "url": "https://goutrgv.com/sports/womens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "university-of-texas-rio-grande-valley_womens_tennis_roster_2025-26.html",
+        "url": "https://goutrgv.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "university-of-texas-rio-grande-valley_womens_tennis_roster.html",
+      "url": "https://goutrgv.com/sports/womens-tennis/roster"
+    },
+    "pages": {
+      "https://goutrgv.com/sports/womens-tennis/roster/coaches/west-nott/4421": "university-of-texas-rio-grande-valley_womens_tennis_coach_bio.html"
+    }
+  },
+  "university-of-the-ozarks:womens_tennis": {
+    "school_name": "University of the Ozarks",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {},
+    "rosters": {
+      "2025-26": {
+        "file": "university-of-the-ozarks_womens_tennis_roster_2025-26.html",
+        "url": "https://uofoathletics.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "university-of-the-ozarks_womens_tennis_roster.html",
+      "url": "https://uofoathletics.com/sports/womens-tennis/roster"
+    }
+  },
+  "franciscan-univ-of-steubenville:womens_tennis": {
+    "school_name": "Franciscan Univ. of Steubenville",
+    "captured_at": "2026-11-28T20:52:30.360330+00:00",
+    "stats": {},
+    "rosters": {
+      "2025-26": {
+        "file": "franciscan-univ-of-steubenville_womens_tennis_roster_2025-26.html",
+        "url": "https://franciscanathletics.com/sports/womens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "franciscan-univ-of-steubenville_womens_tennis_roster.html",
+      "url": "https://franciscanathletics.com/sports/womens-tennis/roster"
+    }
+  }
+}
