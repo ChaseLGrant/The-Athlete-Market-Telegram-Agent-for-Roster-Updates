@@ -1,0 +1,351 @@
+{
+  "canisius:mens_ice_hockey": {
+    "school_name": "Canisius University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "canisius_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://gogriffs.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "canisius_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://gogriffs.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "canisius_mens_ice_hockey_roster.html",
+      "url": "https://gogriffs.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://gogriffs.com/sports/mens-ice-hockey/roster/coaches/trevor-large/1477": "canisius_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "niagara:mens_ice_hockey": {
+    "school_name": "Niagara University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "niagara_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://purpleeagles.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "niagara_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://purpleeagles.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "niagara_mens_ice_hockey_roster.html",
+      "url": "https://purpleeagles.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://purpleeagles.com/sports/mens-ice-hockey/roster/coaches/jason-lammers/1168": "niagara_mens_ice_hockey_coach_bio.html",
+      "https://purpleeagles.com/sports/mens-ice-hockey/coaches": "niagara_mens_ice_hockey_coaches.html"
+    }
+  },
+  "rit:mens_ice_hockey": {
+    "school_name": "Rochester Institute of Technology",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "rit_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://ritathletics.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "rit_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://ritathletics.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "rit_mens_ice_hockey_roster.html",
+      "url": "https://ritathletics.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://ritathletics.com/sports/mens-ice-hockey/coaches": "rit_mens_ice_hockey_coaches.html"
+    }
+  },
+  "bentley:mens_ice_hockey": {
+    "school_name": "Bentley University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "bentley_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://bentleyfalcons.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "bentley_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://bentleyfalcons.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "bentley_mens_ice_hockey_roster.html",
+      "url": "https://bentleyfalcons.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://bentleyfalcons.com/sports/mens-ice-hockey/roster/coaches/andy-jones/589": "bentley_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "holy-cross:mens_ice_hockey": {
+    "school_name": "College of the Holy Cross",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "holy-cross_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://goholycross.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "holy-cross_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://goholycross.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "holy-cross_mens_ice_hockey_roster.html",
+      "url": "https://goholycross.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://goholycross.com/sports/mens-ice-hockey/roster/coaches/bill-riga/1852": "holy-cross_mens_ice_hockey_coach_bio.html",
+      "https://goholycross.com/sports/mens-ice-hockey/coaches": "holy-cross_mens_ice_hockey_coaches.html"
+    }
+  },
+  "robert-morris:mens_ice_hockey": {
+    "school_name": "Robert Morris University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "robert-morris_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://rmucolonials.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "robert-morris_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://rmucolonials.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "robert-morris_mens_ice_hockey_roster.html",
+      "url": "https://rmucolonials.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://rmucolonials.com/sports/mens-ice-hockey/roster/coaches/derek-schooley/1807": "robert-morris_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "stonehill:mens_ice_hockey": {
+    "school_name": "Stonehill College",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "stonehill_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://stonehillskyhawks.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "stonehill_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://stonehillskyhawks.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "stonehill_mens_ice_hockey_roster.html",
+      "url": "https://stonehillskyhawks.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://stonehillskyhawks.com/sports/mens-ice-hockey/roster/coaches/david-berard/1491": "stonehill_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "northern-michigan:mens_ice_hockey": {
+    "school_name": "Northern Michigan University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "northern-michigan_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://nmuwildcats.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "northern-michigan_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://nmuwildcats.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "northern-michigan_mens_ice_hockey_roster.html",
+      "url": "https://nmuwildcats.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://nmuwildcats.com/sports/mens-ice-hockey/roster/coaches/dave-shyiak/572": "northern-michigan_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "adrian:mens_ice_hockey": {
+    "school_name": "Adrian College",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "adrian_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "adrian_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "adrian_mens_ice_hockey_roster.html",
+      "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://adrianbulldogs.com/sports/mens-ice-hockey/roster/coaches/adam-phillips/1643": "adrian_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "hamline:mens_ice_hockey": {
+    "school_name": "Hamline University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "hamline_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "hamline_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://hamlineathletics.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "hamline_mens_ice_hockey_roster.html",
+      "url": "https://hamlineathletics.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://hamlineathletics.com/sports/mens-ice-hockey/roster/coaches/shane-wagner/1935": "hamline_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "st-olaf:mens_ice_hockey": {
+    "school_name": "St. Olaf College",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "st-olaf_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://athletics.stolaf.edu/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "st-olaf_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://athletics.stolaf.edu/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "st-olaf_mens_ice_hockey_roster.html",
+      "url": "https://athletics.stolaf.edu/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://athletics.stolaf.edu/sports/mens-ice-hockey/roster/coaches/tyler-lindstrom/1663": "st-olaf_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "gustavus:mens_ice_hockey": {
+    "school_name": "Gustavus Adolphus College",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "gustavus_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://gogusties.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "gustavus_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://gogusties.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "gustavus_mens_ice_hockey_roster.html",
+      "url": "https://gogusties.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://gogusties.com/sports/mens-ice-hockey/roster/coaches/tyler-walsh/1518": "gustavus_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "uw-stevens-point:mens_ice_hockey": {
+    "school_name": "UW-Stevens Point",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uw-stevens-point_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://athletics.uwsp.edu/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uw-stevens-point_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://athletics.uwsp.edu/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uw-stevens-point_mens_ice_hockey_roster.html",
+      "url": "https://athletics.uwsp.edu/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://athletics.uwsp.edu/sports/mens-ice-hockey/roster/coaches/tyler-krueger/3412": "uw-stevens-point_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "uw-eau-claire:mens_ice_hockey": {
+    "school_name": "UW-Eau Claire",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uw-eau-claire_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://blugolds.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uw-eau-claire_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://blugolds.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uw-eau-claire_mens_ice_hockey_roster.html",
+      "url": "https://blugolds.com/sports/mens-ice-hockey/roster"
+    },
+    "pages": {
+      "https://blugolds.com/sports/mens-ice-hockey/roster/coaches/matt-loen/1516": "uw-eau-claire_mens_ice_hockey_coach_bio.html"
+    }
+  },
+  "hampton-university:mens_ice_hockey": {
+    "school_name": "Hampton University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {},
+    "rosters": {},
+    "roster": {
+      "file": "hampton-university_mens_ice_hockey_roster.html",
+      "url": "https://hamptonpirates.com/sports/mens-ice-hockey/roster"
+    }
+  },
+  "lehigh-university:mens_ice_hockey": {
+    "school_name": "Lehigh University",
+    "captured_at": "2026-11-28T20:52:21.930903+00:00",
+    "stats": {},
+    "rosters": {
+      "2025-26": {
+        "file": "lehigh-university_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://lehighsports.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "lehigh-university_mens_ice_hockey_roster.html",
+      "url": "https://lehighsports.com/sports/mens-ice-hockey/roster"
+    }
+  }
+}
