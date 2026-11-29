@@ -45,7 +45,7 @@ concurrency:
 env:
   DATABASE_URL: ${{ secrets.DATABASE_URL || secrets.DATA_BASE_URI }}
   # same posting list as daily.yml (nothing here posts; this only decides which free sports may be re-researched)
-  ENABLED_SPORTS: ${{ vars.ENABLED_SPORTS || 'baseball,softball,mens_basketball,mens_soccer,football' }}
+  ENABLED_SPORTS: ${{ vars.ENABLED_SPORTS || 'baseball,softball,mens_basketball,mens_soccer,football,womens_basketball,womens_soccer,womens_volleyball' }}
   RESEARCH_ONLY_SPORTS: ${{ vars.RESEARCH_ONLY_SPORTS || 'womens_basketball,womens_soccer,womens_volleyball,mens_volleyball,womens_tennis,mens_tennis' }}
   RESEARCH_WORKERS: ${{ vars.PLUS_RESEARCH_WORKERS || '16' }}
   TEST_MODE: "false"
