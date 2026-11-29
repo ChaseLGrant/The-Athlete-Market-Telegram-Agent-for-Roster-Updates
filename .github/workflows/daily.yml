@@ -37,14 +37,16 @@ env:
   # Men's basketball/soccer use the shared Basketball/Soccer groups. Women's basketball, soccer and volleyball get
   # their OWN channels (2026-11-28 sports expansion): no fallback to the men's group, so a women's feed can never
   # post into the men's channel by accident. A sport with no channel secret is skipped.
+  # 2026-11-28: the women's defaults are the channels' public @usernames (not secrets; the bot @Tam_roster_bot is
+  # admin in all three, checked with telegram-chats). A repository secret of the same name still overrides them.
   TELEGRAM_MBB_CHANNEL_ID: ${{ secrets.TELEGRAM_MBB_CHANNEL_ID || secrets.TELEGRAM_BASKETBALL }}
-  TELEGRAM_WBB_CHANNEL_ID: ${{ secrets.TELEGRAM_WBB_CHANNEL_ID }}
+  TELEGRAM_WBB_CHANNEL_ID: ${{ secrets.TELEGRAM_WBB_CHANNEL_ID || '@theathletemarketwomensbasketball' }}
   TELEGRAM_MSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_MSOC_CHANNEL_ID || secrets.TELEGRAM_SOCCER }}
-  TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID }}
-  TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID }}
+  TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID || '@Theathletemarketwomenssoccer' }}
+  TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID || '@Theathletemarketwomensvolleyball' }}
   # optional private review chat (Approve / Reject buttons)
   TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
-  TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS }}
+  TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS || 'baseball=https://t.me/TheathletemarketBaseball,softball=https://t.me/TheAthleteMarketSoftball,football=https://t.me/TheAthleteMarketFootball,mens_basketball=https://t.me/TheAthleteMarketBasketball,mens_soccer=https://t.me/TheAthleteMarketSoccer,womens_basketball=https://t.me/theathletemarketwomensbasketball,womens_soccer=https://t.me/Theathletemarketwomenssoccer,womens_volleyball=https://t.me/Theathletemarketwomensvolleyball' }}
   PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
   ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
   LLM_ENABLED: ${{ vars.LLM_ENABLED || 'false' }}
