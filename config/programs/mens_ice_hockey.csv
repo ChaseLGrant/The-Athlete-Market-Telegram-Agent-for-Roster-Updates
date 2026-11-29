@@ -1,16 +1,16 @@
 slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
-# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until men's ice hockey is live-verified. New programs: run `python -m app.cli verify --sport mens_ice_hockey --school <slug>` first.
-canisius,Canisius University,,NCAA D1,AHA,NY,sidearm,https://gogriffs.com,mens-ice-hockey,false
-niagara,Niagara University,,NCAA D1,AHA,NY,sidearm,https://purpleeagles.com,mens-ice-hockey,false
-rit,Rochester Institute of Technology,,NCAA D1,AHA,NY,sidearm,https://ritathletics.com,mens-ice-hockey,false
-bentley,Bentley University,,NCAA D1,AHA,MA,sidearm,https://bentleyfalcons.com,mens-ice-hockey,false
-holy-cross,College of the Holy Cross,,NCAA D1,AHA,MA,sidearm,https://goholycross.com,mens-ice-hockey,false
-robert-morris,Robert Morris University,,NCAA D1,AHA,PA,sidearm,https://rmucolonials.com,mens-ice-hockey,false
-stonehill,Stonehill College,,NCAA D1,Independent,MA,sidearm,https://stonehillskyhawks.com,mens-ice-hockey,false
-northern-michigan,Northern Michigan University,,NCAA D1,CCHA,MI,sidearm,https://nmuwildcats.com,mens-ice-hockey,false
-adrian,Adrian College,,NCAA D3,NCHA,MI,sidearm,https://adrianbulldogs.com,mens-ice-hockey,false
-hamline,Hamline University,,NCAA D3,MIAC,MN,sidearm,https://hamlineathletics.com,mens-ice-hockey,false
-st-olaf,St. Olaf College,,NCAA D3,MIAC,MN,sidearm,https://athletics.stolaf.edu,mens-ice-hockey,false
-gustavus,Gustavus Adolphus College,,NCAA D3,MIAC,MN,sidearm,https://gogusties.com,mens-ice-hockey,false
-uw-stevens-point,UW-Stevens Point,,NCAA D3,WIAC,WI,sidearm,https://athletics.uwsp.edu,mens-ice-hockey,false
-uw-eau-claire,UW-Eau Claire,,NCAA D3,WIAC,WI,sidearm,https://blugolds.com,mens-ice-hockey,false
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Activated 2026-11-28 after verify PASS; was inactive until men's ice hockey is live-verified. New programs: run `python -m app.cli verify --sport mens_ice_hockey --school <slug>` first.
+canisius,Canisius University,,NCAA D1,AHA,NY,sidearm,https://gogriffs.com,mens-ice-hockey,true
+niagara,Niagara University,,NCAA D1,AHA,NY,sidearm,https://purpleeagles.com,mens-ice-hockey,true
+rit,Rochester Institute of Technology,,NCAA D1,AHA,NY,sidearm,https://ritathletics.com,mens-ice-hockey,true
+bentley,Bentley University,,NCAA D1,AHA,MA,sidearm,https://bentleyfalcons.com,mens-ice-hockey,true
+holy-cross,College of the Holy Cross,,NCAA D1,AHA,MA,sidearm,https://goholycross.com,mens-ice-hockey,true
+robert-morris,Robert Morris University,,NCAA D1,AHA,PA,sidearm,https://rmucolonials.com,mens-ice-hockey,true
+stonehill,Stonehill College,,NCAA D1,Independent,MA,sidearm,https://stonehillskyhawks.com,mens-ice-hockey,true
+northern-michigan,Northern Michigan University,,NCAA D1,CCHA,MI,sidearm,https://nmuwildcats.com,mens-ice-hockey,true
+adrian,Adrian College,,NCAA D3,NCHA,MI,sidearm,https://adrianbulldogs.com,mens-ice-hockey,true
+hamline,Hamline University,,NCAA D3,MIAC,MN,sidearm,https://hamlineathletics.com,mens-ice-hockey,true
+st-olaf,St. Olaf College,,NCAA D3,MIAC,MN,sidearm,https://athletics.stolaf.edu,mens-ice-hockey,true
+gustavus,Gustavus Adolphus College,,NCAA D3,MIAC,MN,sidearm,https://gogusties.com,mens-ice-hockey,true
+uw-stevens-point,UW-Stevens Point,,NCAA D3,WIAC,WI,sidearm,https://athletics.uwsp.edu,mens-ice-hockey,true
+uw-eau-claire,UW-Eau Claire,,NCAA D3,WIAC,WI,sidearm,https://blugolds.com,mens-ice-hockey,true

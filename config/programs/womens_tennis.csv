@@ -1,19 +1,19 @@
 slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
-# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until women's tennis is live-verified. New programs: run `python -m app.cli verify --sport womens_tennis --school <slug>` first.
-lindenwood,Lindenwood University,,NCAA D1,MIVA,MO,sidearm,https://lindenwoodlions.com,womens-tennis,false
-uc-san-diego,UC San Diego,,NCAA D1,Big West,CA,sidearm,https://ucsdtritons.com,womens-tennis,false
-monmouth,Monmouth University,,NCAA D1,Big East,NJ,sidearm,https://monmouthhawks.com,womens-tennis,false
-towson,Towson University,,NCAA D1,CAA,MD,sidearm,https://towsontigers.com,womens-tennis,false
-hofstra,Hofstra University,,NCAA D1,CAA,NY,sidearm,https://gohofstra.com,womens-tennis,false
-mount-olive,University of Mount Olive,,NCAA D2,Conference Carolinas,NC,sidearm,https://umotrojans.com,womens-tennis,false
-shippensburg,Shippensburg University,,NCAA D2,PSAC,PA,sidearm,https://shipraiders.com,womens-tennis,false
-west-chester,West Chester University,,NCAA D2,PSAC,PA,sidearm,https://wcupagoldenrams.com,womens-tennis,false
-assumption,Assumption University,,NCAA D2,NE10,MA,sidearm,https://assumptiongreyhounds.com,womens-tennis,false
-bentley,Bentley University,,NCAA D2,NE10,MA,sidearm,https://bentleyfalcons.com,womens-tennis,false
-carthage,Carthage College,,NCAA D3,CCIW,WI,sidearm,https://athletics.carthage.edu,womens-tennis,false
-elmhurst,Elmhurst University,,NCAA D3,CCIW,IL,sidearm,https://elmhurstbluejays.com,womens-tennis,false
-messiah,Messiah University,,NCAA D3,CVC,PA,sidearm,https://gomessiah.com,womens-tennis,false
-tufts,Tufts University,,NCAA D3,NESCAC,MA,sidearm,https://gotuftsjumbos.com,womens-tennis,false
-gettysburg,Gettysburg College,,NCAA D3,Centennial,PA,sidearm,https://gettysburgsports.com,womens-tennis,false
-missouri-baptist,Missouri Baptist University,,NAIA,Heart,MO,sidearm,https://mbuspartans.com,womens-tennis,false
-grand-view,Grand View University,,NAIA,Heart,IA,sidearm,https://gvvikings.com,womens-tennis,false
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Activated 2026-11-28 after verify PASS; was inactive until women's tennis is live-verified. New programs: run `python -m app.cli verify --sport womens_tennis --school <slug>` first.
+lindenwood,Lindenwood University,,NCAA D1,MIVA,MO,sidearm,https://lindenwoodlions.com,womens-tennis,true
+uc-san-diego,UC San Diego,,NCAA D1,Big West,CA,sidearm,https://ucsdtritons.com,womens-tennis,true
+monmouth,Monmouth University,,NCAA D1,Big East,NJ,sidearm,https://monmouthhawks.com,womens-tennis,true
+towson,Towson University,,NCAA D1,CAA,MD,sidearm,https://towsontigers.com,womens-tennis,true
+hofstra,Hofstra University,,NCAA D1,CAA,NY,sidearm,https://gohofstra.com,womens-tennis,true
+mount-olive,University of Mount Olive,,NCAA D2,Conference Carolinas,NC,sidearm,https://umotrojans.com,womens-tennis,true
+shippensburg,Shippensburg University,,NCAA D2,PSAC,PA,sidearm,https://shipraiders.com,womens-tennis,true
+west-chester,West Chester University,,NCAA D2,PSAC,PA,sidearm,https://wcupagoldenrams.com,womens-tennis,true
+assumption,Assumption University,,NCAA D2,NE10,MA,sidearm,https://assumptiongreyhounds.com,womens-tennis,true
+bentley,Bentley University,,NCAA D2,NE10,MA,sidearm,https://bentleyfalcons.com,womens-tennis,true
+carthage,Carthage College,,NCAA D3,CCIW,WI,sidearm,https://athletics.carthage.edu,womens-tennis,true
+elmhurst,Elmhurst University,,NCAA D3,CCIW,IL,sidearm,https://elmhurstbluejays.com,womens-tennis,true
+messiah,Messiah University,,NCAA D3,CVC,PA,sidearm,https://gomessiah.com,womens-tennis,true
+tufts,Tufts University,,NCAA D3,NESCAC,MA,sidearm,https://gotuftsjumbos.com,womens-tennis,true
+gettysburg,Gettysburg College,,NCAA D3,Centennial,PA,sidearm,https://gettysburgsports.com,womens-tennis,true
+missouri-baptist,Missouri Baptist University,,NAIA,Heart,MO,sidearm,https://mbuspartans.com,womens-tennis,true
+grand-view,Grand View University,,NAIA,Heart,IA,sidearm,https://gvvikings.com,womens-tennis,true

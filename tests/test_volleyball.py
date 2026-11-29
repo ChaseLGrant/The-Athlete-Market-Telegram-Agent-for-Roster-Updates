@@ -24,4 +24,4 @@ def test_grouped_header_columns():
 def test_live_verified_flags():
     # women's: verified 2026-11-28 on 11 real schools (fixtures in tests/fixtures/sidearm_womens_volleyball)
     assert registry()["womens_volleyball"].live_verified is True
-    assert registry()["mens_volleyball"].live_verified is False
+    assert registry()["mens_volleyball"].live_verified is True  # verified 2026-11-28

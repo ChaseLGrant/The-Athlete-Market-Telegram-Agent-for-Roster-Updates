@@ -1,19 +1,19 @@
 slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
-# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until men's volleyball is live-verified. New programs: run `python -m app.cli verify --sport mens_volleyball --school <slug>` first.
-lindenwood,Lindenwood University,,NCAA D1,MIVA,MO,sidearm,https://lindenwoodlions.com,mens-volleyball,false
-uc-san-diego,UC San Diego,,NCAA D1,Big West,CA,sidearm,https://ucsdtritons.com,mens-volleyball,false
-saint-francis-pa,Saint Francis University,,NCAA D1,NEC,PA,sidearm,https://sfuathletics.com,mens-volleyball,false
-merrimack,Merrimack College,,NCAA D1,NEC,MA,sidearm,https://merrimackathletics.com,mens-volleyball,false
-lewis,Lewis University,,NCAA D2,MIVA,IL,sidearm,https://lewisflyers.com,mens-volleyball,false
-mckendree,McKendree University,,NCAA D2,MIVA,IL,sidearm,https://mckbearcats.com,mens-volleyball,false
-concordia-irvine,Concordia University Irvine,,NCAA D2,MPSF,CA,sidearm,https://cuigoldeneagles.com,mens-volleyball,false
-charleston-wv,University of Charleston,,NCAA D2,EIVA,WV,sidearm,https://ucgoldeneagles.com,mens-volleyball,false
-daemen,Daemen University,,NCAA D2,NEC,NY,sidearm,https://daemenwildcats.com,mens-volleyball,false
-springfield,Springfield College,,NCAA D3,NECVA,MA,sidearm,https://springfieldcollegepride.com,mens-volleyball,false
-stevens,Stevens Institute of Technology,,NCAA D3,CVC,NJ,sidearm,https://stevensducks.com,mens-volleyball,false
-nyu,New York University,,NCAA D3,UVC,NY,sidearm,https://gonyuathletics.com,mens-volleyball,false
-carthage,Carthage College,,NCAA D3,CCIW,WI,sidearm,https://athletics.carthage.edu,mens-volleyball,false
-north-central,North Central College,,NCAA D3,CCIW,IL,sidearm,https://northcentralcardinals.com,mens-volleyball,false
-hope-intl,Hope International University,,NAIA,GSAC,CA,sidearm,https://hiuroyals.com,mens-volleyball,false
-missouri-baptist,Missouri Baptist University,,NAIA,Heart,MO,sidearm,https://mbuspartans.com,mens-volleyball,false
-indiana-tech,Indiana Tech,,NAIA,WHAC,IN,sidearm,https://indianatechwarriors.com,mens-volleyball,false
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Activated 2026-11-28 after verify PASS; was inactive until men's volleyball is live-verified. New programs: run `python -m app.cli verify --sport mens_volleyball --school <slug>` first.
+lindenwood,Lindenwood University,,NCAA D1,MIVA,MO,sidearm,https://lindenwoodlions.com,mens-volleyball,true
+uc-san-diego,UC San Diego,,NCAA D1,Big West,CA,sidearm,https://ucsdtritons.com,mens-volleyball,true
+saint-francis-pa,Saint Francis University,,NCAA D1,NEC,PA,sidearm,https://sfuathletics.com,mens-volleyball,true
+merrimack,Merrimack College,,NCAA D1,NEC,MA,sidearm,https://merrimackathletics.com,mens-volleyball,true
+lewis,Lewis University,,NCAA D2,MIVA,IL,sidearm,https://lewisflyers.com,mens-volleyball,true
+mckendree,McKendree University,,NCAA D2,MIVA,IL,sidearm,https://mckbearcats.com,mens-volleyball,true
+concordia-irvine,Concordia University Irvine,,NCAA D2,MPSF,CA,sidearm,https://cuigoldeneagles.com,mens-volleyball,true
+charleston-wv,University of Charleston,,NCAA D2,EIVA,WV,sidearm,https://ucgoldeneagles.com,mens-volleyball,true
+daemen,Daemen University,,NCAA D2,NEC,NY,sidearm,https://daemenwildcats.com,mens-volleyball,true
+springfield,Springfield College,,NCAA D3,NECVA,MA,sidearm,https://springfieldcollegepride.com,mens-volleyball,true
+stevens,Stevens Institute of Technology,,NCAA D3,CVC,NJ,sidearm,https://stevensducks.com,mens-volleyball,true
+nyu,New York University,,NCAA D3,UVC,NY,sidearm,https://gonyuathletics.com,mens-volleyball,true
+carthage,Carthage College,,NCAA D3,CCIW,WI,sidearm,https://athletics.carthage.edu,mens-volleyball,true
+north-central,North Central College,,NCAA D3,CCIW,IL,sidearm,https://northcentralcardinals.com,mens-volleyball,true
+hope-intl,Hope International University,,NAIA,GSAC,CA,sidearm,https://hiuroyals.com,mens-volleyball,true
+missouri-baptist,Missouri Baptist University,,NAIA,Heart,MO,sidearm,https://mbuspartans.com,mens-volleyball,true
+indiana-tech,Indiana Tech,,NAIA,WHAC,IN,sidearm,https://indianatechwarriors.com,mens-volleyball,true

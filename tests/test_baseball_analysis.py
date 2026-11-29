@@ -127,6 +127,6 @@ def test_all_seven_sports_registered_with_own_weights():
     assert all(c.implemented and c.analyzer and c.module for c in r.values())
     # only sports checked against real live pages (with real-page fixtures) may publish live
     assert all(r[k].live_verified for k in seven)  # all seven checked on real pages (2026-09-28/30)
-    assert not any(r[k].live_verified for k in plus_only)  # research + export only, never posted
+    assert all(r[k].live_verified for k in plus_only | phase2)  # verified on real pages 2026-11-28 (gated by ENABLED_SPORTS)
     assert r["mens_basketball"].weights.usage_departing != r["baseball"].weights.usage_departing
     assert r["mens_basketball"] is not r["womens_basketball"]

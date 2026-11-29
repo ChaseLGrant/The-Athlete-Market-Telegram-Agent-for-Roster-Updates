@@ -1,18 +1,18 @@
 slug,name,short_name,division,conference,state,adapter,base_url,sport_path,active
-# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Inactive until men's lacrosse is live-verified. New programs: run `python -m app.cli verify --sport mens_lacrosse --school <slug>` first.
-le-moyne,Le Moyne College,,NCAA D1,NEC,NY,sidearm,https://lemoynedolphins.com,mens-lacrosse,false
-hofstra,Hofstra University,,NCAA D1,CAA,NY,sidearm,https://gohofstra.com,mens-lacrosse,false
-jacksonville,Jacksonville University,,NCAA D1,ASUN,FL,sidearm,https://judolphins.com,mens-lacrosse,false
-marist,Marist University,,NCAA D1,MAAC,NY,sidearm,https://goredfoxes.com,mens-lacrosse,false
-wagner,Wagner College,,NCAA D1,NEC,NY,sidearm,https://wagnerathletics.com,mens-lacrosse,false
-robert-morris,Robert Morris University,,NCAA D1,NEC,PA,sidearm,https://rmucolonials.com,mens-lacrosse,false
-lenoir-rhyne,Lenoir-Rhyne University,,NCAA D2,SAC,NC,sidearm,https://lrbears.com,mens-lacrosse,false
-adelphi,Adelphi University,,NCAA D2,NE10,NY,sidearm,https://aupanthers.com,mens-lacrosse,false
-saint-leo,Saint Leo University,,NCAA D2,Sunshine State,FL,sidearm,https://saintleolions.com,mens-lacrosse,false
-wingate,Wingate University,,NCAA D2,SAC,NC,sidearm,https://wingatebulldogs.com,mens-lacrosse,false
-assumption,Assumption University,,NCAA D2,NE10,MA,sidearm,https://assumptiongreyhounds.com,mens-lacrosse,false
-tufts,Tufts University,,NCAA D3,NESCAC,MA,sidearm,https://gotuftsjumbos.com,mens-lacrosse,false
-stevenson,Stevenson University,,NCAA D3,MAC Commonwealth,MD,sidearm,https://gomustangsports.com,mens-lacrosse,false
-rit,Rochester Institute of Technology,,NCAA D3,Liberty League,NY,sidearm,https://ritathletics.com,mens-lacrosse,false
-gettysburg,Gettysburg College,,NCAA D3,Centennial,PA,sidearm,https://gettysburgsports.com,mens-lacrosse,false
-york-pa,York College of Pennsylvania,,NCAA D3,MAC Commonwealth,PA,sidearm,https://ycpspartans.com,mens-lacrosse,false
+# Phase 2 seed list (2026-11-28): real Sidearm programs that passed a local page check. Activated 2026-11-28 after verify PASS; was inactive until men's lacrosse is live-verified. New programs: run `python -m app.cli verify --sport mens_lacrosse --school <slug>` first.
+le-moyne,Le Moyne College,,NCAA D1,NEC,NY,sidearm,https://lemoynedolphins.com,mens-lacrosse,true
+hofstra,Hofstra University,,NCAA D1,CAA,NY,sidearm,https://gohofstra.com,mens-lacrosse,true
+jacksonville,Jacksonville University,,NCAA D1,ASUN,FL,sidearm,https://judolphins.com,mens-lacrosse,true
+marist,Marist University,,NCAA D1,MAAC,NY,sidearm,https://goredfoxes.com,mens-lacrosse,true
+wagner,Wagner College,,NCAA D1,NEC,NY,sidearm,https://wagnerathletics.com,mens-lacrosse,true
+robert-morris,Robert Morris University,,NCAA D1,NEC,PA,sidearm,https://rmucolonials.com,mens-lacrosse,true
+lenoir-rhyne,Lenoir-Rhyne University,,NCAA D2,SAC,NC,sidearm,https://lrbears.com,mens-lacrosse,true
+adelphi,Adelphi University,,NCAA D2,NE10,NY,sidearm,https://aupanthers.com,mens-lacrosse,true
+saint-leo,Saint Leo University,,NCAA D2,Sunshine State,FL,sidearm,https://saintleolions.com,mens-lacrosse,true
+wingate,Wingate University,,NCAA D2,SAC,NC,sidearm,https://wingatebulldogs.com,mens-lacrosse,true
+assumption,Assumption University,,NCAA D2,NE10,MA,sidearm,https://assumptiongreyhounds.com,mens-lacrosse,true
+tufts,Tufts University,,NCAA D3,NESCAC,MA,sidearm,https://gotuftsjumbos.com,mens-lacrosse,true
+stevenson,Stevenson University,,NCAA D3,MAC Commonwealth,MD,sidearm,https://gomustangsports.com,mens-lacrosse,true
+rit,Rochester Institute of Technology,,NCAA D3,Liberty League,NY,sidearm,https://ritathletics.com,mens-lacrosse,true
+gettysburg,Gettysburg College,,NCAA D3,Centennial,PA,sidearm,https://gettysburgsports.com,mens-lacrosse,true
+york-pa,York College of Pennsylvania,,NCAA D3,MAC Commonwealth,PA,sidearm,https://ycpspartans.com,mens-lacrosse,true
