@@ -6,7 +6,7 @@ dashboard, but live publishing refuses them until someone verifies and flips the
 """
 from __future__ import annotations
 
-from app.sports import basketball, football, soccer, tennis, volleyball
+from app.sports import basketball, field_hockey, football, ice_hockey, lacrosse, soccer, tennis, volleyball
 from app.sports.base import PositionGroupSpec as P
 from app.sports.base import SignalWeights, SportConfig
 from app.sports.baseball import config as bb
@@ -74,13 +74,27 @@ def registry() -> dict[str, SportConfig]:
             # "Verify a sport" run 46181852057; pages in tests/fixtures/sidearm_womens_volleyball)
             "womens_volleyball": _usage("womens_volleyball", "Women's Volleyball", volleyball, "fall", "#CollegeVolleyball",
                                         True),
-            # NOT live-verified (research + review only)
+            # verified 2026-11-28: "Verify a sport" run 46188614729, 17/17 seed schools PASS (pages in
+            # tests/fixtures/sidearm_mens_volleyball). Posting still needs ENABLED_SPORTS + TELEGRAM_MVB_CHANNEL_ID.
             "mens_volleyball": _usage("mens_volleyball", "Men's Volleyball", volleyball, "spring", "#CollegeVolleyball",
-                                      False),
-            # added 2026-10-30 for Recruiting Insider Plus; research + export only (RESEARCH_ONLY_SPORTS), never
-            # posts. Seasons are labelled "2025-26" on Sidearm tennis pages, so they use the winter label style.
-            "womens_tennis": _usage("womens_tennis", "Women's Tennis", tennis, "winter", "#CollegeTennis", False),
-            "mens_tennis": _usage("mens_tennis", "Men's Tennis", tennis, "winter", "#CollegeTennis", False),
+                                      True),
+            # added 2026-10-30 for Recruiting Insider Plus. Seasons are labelled "2025-26" on Sidearm tennis pages, so
+            # they use the winter label style. Verified 2026-11-28: runs 46188628599 (W, 17/17 seed schools PASS) and
+            # 46188625881 (M, 18/18 PASS). Posting still needs ENABLED_SPORTS + a channel secret.
+            "womens_tennis": _usage("womens_tennis", "Women's Tennis", tennis, "winter", "#CollegeTennis", True),
+            "mens_tennis": _usage("mens_tennis", "Men's Tennis", tennis, "winter", "#CollegeTennis", True),
+            # Phase 2 sports expansion (2026-11-28). Verified the same day ("Verify a sport", every seed school PASS):
+            # men's lacrosse 16/16 (run 46188609276), women's lacrosse 17/17 (46188611848), men's ice hockey 14/14
+            # (46188617683), women's ice hockey 14/14 (46188620381), field hockey 16/16 (46188623122); real pages are
+            # fixtures in tests/fixtures/sidearm_<sport>. Posting is still gated by ENABLED_SPORTS and a channel secret.
+            "mens_lacrosse": _usage("mens_lacrosse", "Men's Lacrosse", lacrosse, "spring", "#CollegeLacrosse", True),
+            "womens_lacrosse": _usage("womens_lacrosse", "Women's Lacrosse", lacrosse.WOMENS, "spring", "#WLax",
+                                      True),
+            "mens_ice_hockey": _usage("mens_ice_hockey", "Men's Ice Hockey", ice_hockey, "winter", "#CollegeHockey",
+                                      True),
+            "womens_ice_hockey": _usage("womens_ice_hockey", "Women's Ice Hockey", ice_hockey, "winter",
+                                        "#WomensHockey", True),
+            "field_hockey": _usage("field_hockey", "Field Hockey", field_hockey, "fall", "#FieldHockey", True),
         }
     return _REGISTRY
 

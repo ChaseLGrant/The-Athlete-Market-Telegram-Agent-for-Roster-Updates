@@ -44,6 +44,16 @@ jobs:
       TELEGRAM_MSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_MSOC_CHANNEL_ID || secrets.TELEGRAM_SOCCER }}
       TELEGRAM_WSOC_CHANNEL_ID: ${{ secrets.TELEGRAM_WSOC_CHANNEL_ID || '@Theathletemarketwomenssoccer' }}
       TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID || '@Theathletemarketwomensvolleyball' }}
+      # Phase 2 sports (2026-11-28): each gets its OWN channel, no fallback to another sport's group. A sport with no
+      # channel secret is skipped. They also post only once live-verified and listed in ENABLED_SPORTS.
+      TELEGRAM_MVB_CHANNEL_ID: ${{ secrets.TELEGRAM_MVB_CHANNEL_ID }}
+      TELEGRAM_MLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_MLAX_CHANNEL_ID }}
+      TELEGRAM_WLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_WLAX_CHANNEL_ID }}
+      TELEGRAM_MHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_MHOCKEY_CHANNEL_ID }}
+      TELEGRAM_WHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_WHOCKEY_CHANNEL_ID }}
+      TELEGRAM_FHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_FHOCKEY_CHANNEL_ID }}
+      TELEGRAM_MTEN_CHANNEL_ID: ${{ secrets.TELEGRAM_MTEN_CHANNEL_ID }}
+      TELEGRAM_WTEN_CHANNEL_ID: ${{ secrets.TELEGRAM_WTEN_CHANNEL_ID }}
       # optional private review chat (Approve / Reject buttons)
       TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
       TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS || 'baseball=https://t.me/TheathletemarketBaseball,softball=https://t.me/TheAthleteMarketSoftball,football=https://t.me/TheAthleteMarketFootball,mens_basketball=https://t.me/TheAthleteMarketBasketball,mens_soccer=https://t.me/TheAthleteMarketSoccer,womens_basketball=https://t.me/theathletemarketwomensbasketball,womens_soccer=https://t.me/Theathletemarketwomenssoccer,womens_volleyball=https://t.me/Theathletemarketwomensvolleyball' }}

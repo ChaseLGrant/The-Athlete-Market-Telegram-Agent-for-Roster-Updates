@@ -1,0 +1,62 @@
+{
+  "mount-olive:mens_tennis": {
+    "school_name": "University of Mount Olive",
+    "captured_at": "2026-11-28T20:52:36.217128+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "mount-olive_mens_tennis_stats_2025-26.html",
+        "url": "https://umotrojans.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "mount-olive_mens_tennis_roster_2025-26.html",
+        "url": "https://umotrojans.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "mount-olive_mens_tennis_roster.html",
+      "url": "https://umotrojans.com/sports/mens-tennis/roster"
+    }
+  },
+  "carthage:mens_tennis": {
+    "school_name": "Carthage College",
+    "captured_at": "2026-11-28T20:52:36.217128+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "carthage_mens_tennis_stats_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "carthage_mens_tennis_roster_2025-26.html",
+        "url": "https://athletics.carthage.edu/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "carthage_mens_tennis_roster.html",
+      "url": "https://athletics.carthage.edu/sports/mens-tennis/roster"
+    }
+  },
+  "uc-san-diego:mens_tennis": {
+    "school_name": "UC San Diego",
+    "captured_at": "2026-11-28T20:53:24.978354+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "uc-san-diego_mens_tennis_stats_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/mens-tennis/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "uc-san-diego_mens_tennis_roster_2025-26.html",
+        "url": "https://ucsdtritons.com/sports/mens-tennis/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "uc-san-diego_mens_tennis_roster.html",
+      "url": "https://ucsdtritons.com/sports/mens-tennis/roster"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adrian:mens_ice_hockey": {
+    "school_name": "Adrian College",
+    "captured_at": "2026-11-28T20:52:36.154880+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "adrian_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "adrian_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "adrian_mens_ice_hockey_roster.html",
+      "url": "https://adrianbulldogs.com/sports/mens-ice-hockey/roster"
+    }
+  },
+  "canisius:mens_ice_hockey": {
+    "school_name": "Canisius University",
+    "captured_at": "2026-11-28T20:52:36.154880+00:00",
+    "stats": {
+      "2025-26": {
+        "file": "canisius_mens_ice_hockey_stats_2025-26.html",
+        "url": "https://gogriffs.com/sports/mens-ice-hockey/stats/2025-26"
+      }
+    },
+    "rosters": {
+      "2025-26": {
+        "file": "canisius_mens_ice_hockey_roster_2025-26.html",
+        "url": "https://gogriffs.com/sports/mens-ice-hockey/roster/2025-26"
+      }
+    },
+    "roster": {
+      "file": "canisius_mens_ice_hockey_roster.html",
+      "url": "https://gogriffs.com/sports/mens-ice-hockey/roster"
+    }
+  }
+}

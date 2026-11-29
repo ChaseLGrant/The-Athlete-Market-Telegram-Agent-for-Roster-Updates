@@ -1,0 +1,62 @@
+{
+  "shippensburg:field_hockey": {
+    "school_name": "Shippensburg University",
+    "captured_at": "2026-11-28T20:52:36.167696+00:00",
+    "stats": {
+      "2025": {
+        "file": "shippensburg_field_hockey_stats_2025.html",
+        "url": "https://shipraiders.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "shippensburg_field_hockey_roster_2025.html",
+        "url": "https://shipraiders.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "shippensburg_field_hockey_roster.html",
+      "url": "https://shipraiders.com/sports/field-hockey/roster"
+    }
+  },
+  "stevenson:field_hockey": {
+    "school_name": "Stevenson University",
+    "captured_at": "2026-11-28T20:52:36.167696+00:00",
+    "stats": {
+      "2025": {
+        "file": "stevenson_field_hockey_stats_2025.html",
+        "url": "https://gomustangsports.com/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "stevenson_field_hockey_roster_2025.html",
+        "url": "https://gomustangsports.com/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "stevenson_field_hockey_roster.html",
+      "url": "https://gomustangsports.com/sports/field-hockey/roster"
+    }
+  },
+  "bellarmine:field_hockey": {
+    "school_name": "Bellarmine University",
+    "captured_at": "2026-11-28T20:53:23.381213+00:00",
+    "stats": {
+      "2025": {
+        "file": "bellarmine_field_hockey_stats_2025.html",
+        "url": "https://athletics.bellarmine.edu/sports/field-hockey/stats/2025"
+      }
+    },
+    "rosters": {
+      "2025": {
+        "file": "bellarmine_field_hockey_roster_2025.html",
+        "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster/2025"
+      }
+    },
+    "roster": {
+      "file": "bellarmine_field_hockey_roster.html",
+      "url": "https://athletics.bellarmine.edu/sports/field-hockey/roster"
+    }
+  }
+}

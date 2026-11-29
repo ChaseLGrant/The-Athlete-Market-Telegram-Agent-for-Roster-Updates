@@ -1,0 +1,57 @@
+{
+  "springfield:mens_volleyball": {
+    "school_name": "Springfield College",
+    "captured_at": "2026-11-28T20:52:36.191416+00:00",
+    "stats": {
+      "2026": {
+        "file": "springfield_mens_volleyball_stats_2026.html",
+        "url": "https://springfieldcollegepride.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {},
+    "roster": {
+      "file": "springfield_mens_volleyball_roster.html",
+      "url": "https://springfieldcollegepride.com/sports/mens-volleyball/roster"
+    }
+  },
+  "lindenwood:mens_volleyball": {
+    "school_name": "Lindenwood University",
+    "captured_at": "2026-11-28T20:52:36.191416+00:00",
+    "stats": {
+      "2026": {
+        "file": "lindenwood_mens_volleyball_stats_2026.html",
+        "url": "https://lindenwoodlions.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lindenwood_mens_volleyball_roster_2026.html",
+        "url": "https://lindenwoodlions.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lindenwood_mens_volleyball_roster.html",
+      "url": "https://lindenwoodlions.com/sports/mens-volleyball/roster"
+    }
+  },
+  "lewis:mens_volleyball": {
+    "school_name": "Lewis University",
+    "captured_at": "2026-11-28T20:52:36.191416+00:00",
+    "stats": {
+      "2026": {
+        "file": "lewis_mens_volleyball_stats_2026.html",
+        "url": "https://lewisflyers.com/sports/mens-volleyball/stats/2026"
+      }
+    },
+    "rosters": {
+      "2026": {
+        "file": "lewis_mens_volleyball_roster_2026.html",
+        "url": "https://lewisflyers.com/sports/mens-volleyball/roster/2026"
+      }
+    },
+    "roster": {
+      "file": "lewis_mens_volleyball_roster.html",
+      "url": "https://lewisflyers.com/sports/mens-volleyball/roster"
+    }
+  }
+}

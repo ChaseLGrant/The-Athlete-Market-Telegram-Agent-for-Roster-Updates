@@ -1,9 +1,16 @@
-"""Find programs to watch from the NCAA's official member directory (instead of typing URLs by hand).
+"""Find programs to watch from the NCAA's school list (instead of typing URLs by hand).
 
-    python -m app.cli discover --sport baseball --probe      # print what the directory returns
+    python -m app.cli refresh-directory [--limit 120]       # add new schools from NCAA.com's directory (once a night)
+    python -m app.cli discover --sport baseball --probe      # print a few NCAA.com directory records
     python -m app.cli discover --sport baseball [--limit 60] # check new schools' sites, add the readable ones
 
-For each school the directory lists (with its official athletics site), the site is checked with the
+Source (2026-11-28): the NCAA member-directory API (web3.ncaa.org) now denies our crawler (robots.txt "Access
+Denied"), so the school list comes from NCAA.com's public directory (app/pipeline/directory.py), stored in the
+`schools` table by refresh-directory. Discovery for a sport reads that table: no directory request per sport.
+NCAA.com doesn't say which sports a school sponsors, so a school without the sport fails the site check (404) and is
+stored inactive with that reason, and isn't checked again. The per-sport conference is unknown for these teams.
+
+For each known school (with its official athletics site), the site is checked with the
 same code as `verify`. PASS -> the program is added as an active team; anything else -> it's recorded as
 inactive with the reason, so it isn't checked again every night. Nothing is guessed, and every request
 goes through PoliteFetcher (robots.txt, crawl delay). Programs live in the database; the CSV files still
@@ -28,6 +35,8 @@ from app.collectors.sidearm import SidearmAdapter
 from app.logging_setup import record_event
 from app.models import School, Team
 
+# retired 2026-11-28: web3.ncaa.org answers our crawler (robots.txt included) with "Access Denied". Kept for reference;
+# nothing requests it any more.
 DIRECTORY = "https://web3.ncaa.org/directory/api/directory/memberList?type=12&sportCode={code}"
 SPORT_CODES = {
     "baseball": "MBA", "softball": "WSB", "football": "MFB", "mens_basketball": "MBB",
@@ -41,23 +50,27 @@ SPORT_PATHS = {
     "mens_soccer": "mens-soccer", "womens_soccer": "womens-soccer",
     "womens_volleyball": "womens-volleyball", "mens_volleyball": "mens-volleyball",
     "womens_tennis": "womens-tennis", "mens_tennis": "mens-tennis",
+    "mens_lacrosse": "mens-lacrosse", "womens_lacrosse": "womens-lacrosse",
+    "mens_ice_hockey": "mens-ice-hockey", "womens_ice_hockey": "womens-ice-hockey",
+    "field_hockey": "field-hockey",
 }
 
 
-def fetch_directory(sport: str, fetcher: PoliteFetcher | None = None) -> list[dict]:
-    f = fetcher or PoliteFetcher()
-    res = f.get(DIRECTORY.format(code=SPORT_CODES[sport]))
-    data = json.loads(res.text)
-    if isinstance(data, dict):  # some APIs wrap the list
-        data = next((v for v in data.values() if isinstance(v, list)), [])
-    return [d for d in data if isinstance(d, dict)]
+def fetch_directory(sport: str, fetcher: PoliteFetcher | None = None, session: Session | None = None) -> list[dict]:
+    """School records for discovery: the schools table (filled from NCAA.com by refresh-directory). Without a
+    database session, a small live sample from NCAA.com (used by probe)."""
+    from app.pipeline import directory
+
+    if session is not None:
+        return directory.records_from_db(session)
+    return directory.sample_records(3, seed=f"probe:{sport}", fetcher=fetcher)
 
 
 def probe(sport: str, echo=print) -> int:
     try:
         rows = fetch_directory(sport)
     except (SourceUnavailable, ValueError) as e:
-        echo(f"✗ could not read the NCAA directory: {getattr(e, 'reason', None) or e}")
+        echo(f"✗ could not read the NCAA.com directory: {getattr(e, 'reason', None) or e}")
         return 1
     echo(f"{len(rows)} records")
     for r in rows[:3]:
@@ -120,7 +133,7 @@ def candidates(records: list[dict]) -> list[Candidate]:
         seen.add(host(url))
         div = r.get("division")
         out.append(Candidate(
-            slug=slugify(name), name=name, base_url=url,
+            slug=r.get("schoolSlug") or slugify(name), name=name, base_url=url,
             division=f"NCAA D{div}" if str(div) in ("1", "2", "3") else None,
             conference=(r.get("conferenceName") or "").strip() or None,
             state=((r.get("memberOrgAddress") or {}).get("state") or None),
@@ -163,7 +176,7 @@ def discover(session: Session, sport: str, *, limit: int = 60, workers: int = 8,
     """Check up to `limit` directory schools not seen before; add the ones whose pages read correctly."""
     now = now or datetime.now(timezone.utc)
     if records is None:
-        records = fetch_directory(sport)
+        records = fetch_directory(sport, session=session)
     known_hosts = {host(t.base_url) for t in session.scalars(select(Team).where(Team.sport == sport))}
     todo = [c for c in candidates(records) if host(c.base_url) not in known_hosts][:limit]
     echo(f"{len(records)} schools in the directory; checking {len(todo)} new ones "
@@ -186,7 +199,8 @@ def discover(session: Session, sport: str, *, limit: int = 60, workers: int = 8,
             team = Team(school_id=school.id, sport=sport, adapter="sidearm", base_url=c.base_url,
                         sport_path=SPORT_PATHS[sport])
             session.add(team)
-        team.conference = c.conference  # this sport's conference (the directory is per sport)
+        if c.conference:  # this sport's conference, when the source gives one (NCAA.com doesn't: left unknown)
+            team.conference = c.conference
         team.active = verdict == "PASS"
         team.notes = f"discover {now.date()}: {verdict} — {reason}"
         echo(f"{verdict:<5} {c.name} ({c.base_url}){'' if verdict == 'PASS' else ' — ' + reason[:160]}")
@@ -201,7 +215,10 @@ def sync_conferences(session: Session, sport: str, records: list[dict] | None = 
     crawls no school site). Audit fix 2026-10-30: Howard men's soccer showed MEAC (the school's conference)
     instead of the NEC, where it plays."""
     if records is None:
-        records = fetch_directory(sport)
+        # No source gives a per-sport conference any more (web3.ncaa.org denies crawlers; NCAA.com only lists a
+        # school's main conference). Keep what we have rather than guess.
+        echo(f"[{sport}] conferences unchanged: no per-sport conference source (web3.ncaa.org denies crawlers)")
+        return 0
     by_host = {host(c.base_url): c for c in candidates(records)}
     n = 0
     for t in session.scalars(select(Team).where(Team.sport == sport)):

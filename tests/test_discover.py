@@ -76,9 +76,9 @@ def test_directory_refusal_does_not_fail_the_night(monkeypatch, capsys, tmp_path
     from app.collectors.base import SourceUnavailable
     from app.pipeline import discover as disc
 
-    def refused(sport, fetcher=None):
-        raise SourceUnavailable("https://web3.ncaa.org/robots.txt", "robots.txt access denied", 403)
+    def refused(sport, fetcher=None, session=None):
+        raise SourceUnavailable("https://www.ncaa.com/robots.txt", "robots.txt access denied", 403)
 
     monkeypatch.setattr(disc, "fetch_directory", refused)
     assert cli.main(["discover", "--sport", "baseball", "--limit", "5"]) == 0
-    assert "couldn't read the NCAA directory (robots.txt access denied)" in capsys.readouterr().out
+    assert "couldn't read the school directory (robots.txt access denied)" in capsys.readouterr().out

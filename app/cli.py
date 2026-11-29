@@ -69,6 +69,8 @@ def main(argv: list[str] | None = None) -> int:
     dv.add_argument("--probe", action="store_true", help="only print what the NCAA directory returns")
     dv.add_argument("--limit", type=int, default=60, help="max new schools to check this run")
     dv.add_argument("--workers", type=int, default=8, help="schools checked at the same time")
+    rd = sub.add_parser("refresh-directory")  # new schools from NCAA.com's public directory (no school sites)
+    rd.add_argument("--limit", type=int, default=120, help="max new school pages to read")
     sc = sub.add_parser("sync-conferences")  # each team's conference for its sport, from the NCAA directory
     sc.add_argument("--sport", default="all")
     sub.add_parser("expire")
@@ -112,6 +114,19 @@ def main(argv: list[str] | None = None) -> int:
         return export_posts(a.out, a.days)
     if a.cmd == "export-opportunities":
         return export_opportunities(a.out)
+    if a.cmd == "refresh-directory":
+        from app.collectors.base import SourceUnavailable
+        from app.pipeline.directory import refresh_directory
+
+        try:
+            with session_scope() as s:
+                counts = refresh_directory(s, limit=a.limit)
+        except SourceUnavailable as e:
+            # never worked around: the known schools stay, discovery still runs on them
+            print(f"couldn't read the NCAA.com directory ({e.reason}); no new schools tonight")
+            return 0
+        print(f"NCAA.com directory: {counts}")
+        return 0
     if a.cmd == "discover":
         from app.pipeline.discover import discover
 
@@ -124,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
             except SourceUnavailable as e:
                 # e.g. the NCAA directory's robots.txt refused us (seen 2026-10-01). We never work around that;
                 # finding new schools just waits for another night, and research still runs.
-                print(f"[{sport}] couldn't read the NCAA directory ({e.reason}); no new schools tonight")
+                print(f"[{sport}] couldn't read the school directory ({e.reason}); no new schools tonight")
                 continue
             print(f"[{sport}] added {counts['PASS']}, needs a look {counts['CHECK']}, unreadable {counts['FAIL']}")
         return 0

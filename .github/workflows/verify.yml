@@ -8,15 +8,15 @@ on:
       sport:
         description: "Sport to check"
         type: choice
-        options: [softball, mens_basketball, womens_basketball, mens_soccer, womens_soccer, womens_volleyball, football, baseball]
+        options: [softball, mens_basketball, womens_basketball, mens_soccer, womens_soccer, womens_volleyball, football, baseball, mens_volleyball, mens_lacrosse, womens_lacrosse, mens_ice_hockey, womens_ice_hockey, field_hockey, mens_tennis, womens_tennis]
         default: softball
 
 permissions:
   contents: read
 
 jobs:
-  # Checks a sport's page reading on real school sites (CSV programs + 12 random schools from the NCAA
-  # directory). Writes nothing to the database and posts nothing. The pages it read are pushed to the
+  # Checks a sport's page reading on real school sites (CSV programs + 12 random schools from NCAA.com's school
+  # directory; some of those don't sponsor the sport and answer 404, which is expected). Writes nothing to the database and posts nothing. The pages it read are pushed to the
   # branch captured/<sport> so they can become test fixtures (the only thing this job may write).
   verify:
     runs-on: ubuntu-latest
