@@ -4,6 +4,7 @@ engine's own export (exports/opportunities.json.gz), for `fulfillment/load_publi
 Rules (same as fulfillment-engine/mvp/engine.py):
 - no record without a source URL; roster turnover is NEVER 'Verified Open Need'
 - HIGH confidence + observed departures = 'Likely Future Need'; everything else 'Possible Fit'; expired = 'Unknown'
+- programs without a division (Independent / reclassifying) are skipped: programs.division is NOT NULL
 - coaches only when the export has name + email + an official staff/coach page URL on the roster's own site
 Public data only (official rosters, stats and staff directories). No family data here.
 """
@@ -54,11 +55,17 @@ def main(export_path, outdir):
     gen = raw.get("generated_at")
     now = datetime.now(timezone.utc)
     progs, coaches, opps = {}, {}, []
-    stats = {"records": 0, "skipped_sport": 0, "skipped_no_source": 0}
+    stats = {"records": 0, "skipped_sport": 0, "skipped_no_source": 0, "skipped_no_division": 0}
     for o in raw["opportunities"]:
         stats["records"] += 1
         if o.get("sport") not in SPORT_MAP:
             stats["skipped_sport"] += 1
+            continue
+        if not o.get("division"):
+            # programs.division is NOT NULL; Independent / reclassifying schools (e.g. La Sierra, Louisiana College)
+            # come through the export with no division and aborted the whole apply (run 46674871525). No family level
+            # can match them anyway, so skip and count.
+            stats["skipped_no_division"] += 1
             continue
         urls = [s["url"] for s in o.get("sources") or [] if s.get("url")]
         if not urls:
