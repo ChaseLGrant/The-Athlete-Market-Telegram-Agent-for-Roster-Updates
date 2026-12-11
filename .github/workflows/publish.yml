@@ -46,7 +46,9 @@ jobs:
       TELEGRAM_WVB_CHANNEL_ID: ${{ secrets.TELEGRAM_WVB_CHANNEL_ID || '@Theathletemarketwomensvolleyball' }}
       # Phase 2 sports (2026-11-28): each gets its OWN channel, no fallback to another sport's group. A sport with no
       # channel secret is skipped. They also post only once live-verified and listed in ENABLED_SPORTS.
-      TELEGRAM_MVB_CHANNEL_ID: ${{ secrets.TELEGRAM_MVB_CHANNEL_ID }}
+      # 2026-12-09: men's volleyball defaults to its public @username (Chase created the channel; bot @Tam_roster_bot
+      # added as admin with Post Messages). A repository secret of the same name still overrides it.
+      TELEGRAM_MVB_CHANNEL_ID: ${{ secrets.TELEGRAM_MVB_CHANNEL_ID || '@TheAthletemarketMensVolleyball' }}
       TELEGRAM_MLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_MLAX_CHANNEL_ID }}
       TELEGRAM_WLAX_CHANNEL_ID: ${{ secrets.TELEGRAM_WLAX_CHANNEL_ID }}
       TELEGRAM_MHOCKEY_CHANNEL_ID: ${{ secrets.TELEGRAM_MHOCKEY_CHANNEL_ID }}
@@ -56,7 +58,7 @@ jobs:
       TELEGRAM_WTEN_CHANNEL_ID: ${{ secrets.TELEGRAM_WTEN_CHANNEL_ID }}
       # optional private review chat (Approve / Reject buttons)
       TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
-      TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS || 'baseball=https://t.me/TheathletemarketBaseball,softball=https://t.me/TheAthleteMarketSoftball,football=https://t.me/TheAthleteMarketFootball,mens_basketball=https://t.me/TheAthleteMarketBasketball,mens_soccer=https://t.me/TheAthleteMarketSoccer,womens_basketball=https://t.me/theathletemarketwomensbasketball,womens_soccer=https://t.me/Theathletemarketwomenssoccer,womens_volleyball=https://t.me/Theathletemarketwomensvolleyball' }}
+      TELEGRAM_JOIN_LINKS: ${{ vars.TELEGRAM_JOIN_LINKS || 'baseball=https://t.me/TheathletemarketBaseball,softball=https://t.me/TheAthleteMarketSoftball,football=https://t.me/TheAthleteMarketFootball,mens_basketball=https://t.me/TheAthleteMarketBasketball,mens_soccer=https://t.me/TheAthleteMarketSoccer,womens_basketball=https://t.me/theathletemarketwomensbasketball,womens_soccer=https://t.me/Theathletemarketwomenssoccer,womens_volleyball=https://t.me/Theathletemarketwomensvolleyball,mens_volleyball=https://t.me/TheAthletemarketMensVolleyball' }}
       PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       LLM_ENABLED: ${{ vars.LLM_ENABLED || 'false' }}
@@ -64,9 +66,10 @@ jobs:
       # not LOW confidence) approve themselves; one per sport goes out per day, the rest wait in the queue.
       # Set the repository variable AUTO_APPROVE=false to go back to approving by hand.
       # Sports switched on (owner's choice: men's soccer and men's basketball from 2026-09-30, football from 2026-10-02;
-      # women's basketball, soccer and volleyball from 2026-11-28, after check-telegram passed for all three). To change it, set the repository variable ENABLED_SPORTS, e.g.
+      # women's basketball, soccer and volleyball from 2026-11-28, after check-telegram passed for all three;
+      # men's volleyball from the merge of this change, 2026-12-09 PR). To change it, set the repository variable ENABLED_SPORTS, e.g.
       # baseball,softball,mens_basketball,mens_soccer,football  (empty variable = the list below).
-      ENABLED_SPORTS: ${{ vars.ENABLED_SPORTS || 'baseball,softball,mens_basketball,mens_soccer,football,womens_basketball,womens_soccer,womens_volleyball' }}
+      ENABLED_SPORTS: ${{ vars.ENABLED_SPORTS || 'baseball,softball,mens_basketball,mens_soccer,football,womens_basketball,womens_soccer,womens_volleyball,mens_volleyball' }}
       AUTO_APPROVE: ${{ vars.AUTO_APPROVE || 'true' }}
       # Owner's choice (2026-10-06): post the strongest opportunity each day (top ranked: signal x confidence, with
       # small penalties for stale data and for repeating a recent school or position). PICK_MODE=random picks at random.
