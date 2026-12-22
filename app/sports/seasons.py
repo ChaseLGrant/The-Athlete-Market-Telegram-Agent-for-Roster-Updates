@@ -31,6 +31,17 @@ def next_season(label: str, style: str) -> str:
     return label_for(style, y + 1) if y is not None else label
 
 
+def current_roster_year(style: str, today: date) -> int:
+    """Start year of the season whose roster schools publish now (rosters for the coming season go up from about
+    August): spring (baseball) in Dec 2026 -> 2027; fall (football) in Dec 2026 -> 2026; winter (basketball) in
+    Dec 2026 -> 2026 ("2026-27")."""
+    if style == "spring":
+        return today.year + 1 if today.month >= 8 else today.year
+    if style in ("fall", "winter"):
+        return today.year if today.month >= 8 else today.year - 1
+    raise ValueError(f"unknown season style {style!r}")
+
+
 def latest_completed_season(style: str, today: date) -> str:
     """The most recent season whose final stats are published."""
     if style == "spring":  # done by late June
