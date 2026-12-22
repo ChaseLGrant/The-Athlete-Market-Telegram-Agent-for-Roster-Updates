@@ -365,6 +365,18 @@ def export_posts(out: str, days: int) -> int:
     return 0
 
 
+def _team_roster(by_label: dict, roster_season: str | None) -> dict | None:
+    """{"season", "player_count", "collected_at", "seasons": {label: count}} for the season the item was read from,
+    plus every season read for the team (newest snapshot each), or None when no snapshot is stored."""
+    if not by_label:
+        return None
+    hit = by_label.get(roster_season) if roster_season else None
+    return {"season": roster_season if hit else None,
+            "player_count": hit[0] if hit else None,
+            "collected_at": hit[1].isoformat() if hit and hit[1] else None,
+            "seasons": {k: v[0] for k, v in sorted(by_label.items())}}
+
+
 def export_opportunities(out: str) -> int:
     """Write every current (not rejected/expired) roster opportunity, with its evidence and sources, plus
     per-sport/division coverage counts, to a JSON file. Read by Recruiting Insider Plus (weekly
@@ -378,7 +390,7 @@ def export_opportunities(out: str) -> int:
 
     from sqlalchemy import func
 
-    from app.models import RosterSnapshot, School, Status, Team
+    from app.models import RosterSnapshot, School, Season, Status, Team
     from app.pipeline.opportunities import render_content
     from app.sports.registry import get_sport
 
@@ -395,6 +407,15 @@ def export_opportunities(out: str) -> int:
         # team's latest research (its group no longer qualifies or no longer exists), so it is not current
         last_roster = dict(s.execute(select(RosterSnapshot.team_id, func.max(RosterSnapshot.collected_at))
                                      .group_by(RosterSnapshot.team_id)).all())
+        # 2026-12-21 (Insider Plus roster quality gate): the full team roster size per season, newest read of each,
+        # so paid reports can skip thin reads (metrics.roster_count is only the position group).
+        team_rosters: dict = {}
+        for tid, label, n, at in s.execute(
+                select(RosterSnapshot.team_id, Season.label, RosterSnapshot.player_count, RosterSnapshot.collected_at)
+                .join(Season, Season.id == RosterSnapshot.season_id)):
+            cur = team_rosters.setdefault(tid, {}).get(label)
+            if cur is None or (at and (cur[1] is None or at > cur[1])):
+                team_rosters[tid][label] = (n, at)
         not_current = gate_failed = 0
         for o in s.scalars(q):
             sc, tm = o.school, o.team
@@ -440,6 +461,7 @@ def export_opportunities(out: str) -> int:
                 "first_detected_at": iso(o.first_detected_at), "last_verified_at": iso(o.last_verified_at),
                 "last_analyzed_at": iso(o.last_analyzed_at), "team_id": o.team_id,
                 "expires_at": iso(o.expires_at),
+                "team_roster": _team_roster(team_rosters.get(o.team_id) or {}, o.roster_season),
             })
         # Drop items the team's latest analysis no longer produces (e.g. an old merged "INF" group after the
         # infield split, 2026-10-30): an item counts only if it was analyzed within a day of the team's newest.

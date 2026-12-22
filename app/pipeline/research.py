@@ -32,7 +32,7 @@ from app.pipeline.opportunities import upsert_from_analysis
 from app.settings import get_settings
 from app.sports.baseball.positions import normalize_class_year, parse_bats_throws
 from app.sports.registry import get_sport, registry
-from app.sports.seasons import label_for, start_year
+from app.sports.seasons import current_roster_year, label_for, start_year
 from app.sports.seasons import latest_completed_season as _latest
 
 log = logging.getLogger("roster_intel")
@@ -235,6 +235,32 @@ class TeamPages:
     prev_roster: RawRoster | None = None  # the stats season's roster, when the current one is newer
 
 
+# A season-specific roster page replaces the default /roster page only when it lists at least this share of the
+# default page's players (a stub "2027" page with a handful of names is not a better read).
+NEWER_ROSTER_MIN_SHARE = 0.6
+
+
+def newer_season_roster(adapter, ref: TeamRef, season_style: str, today: date, roster: RawRoster) -> RawRoster:
+    """Many sites keep the default /roster page on last season after the new roster is posted at /roster/<season>
+    (e.g. Southern Virginia baseball, Dec 2026: /roster = 2026, /roster/2027 = the 2027 team). When the default page
+    is older than the season schools publish now, read the current-season page and use it if it is really that
+    season and not a stub. Any failure keeps the default page (nothing new is stored as unavailable)."""
+    ry = start_year(roster.season_label)
+    cy = current_roster_year(season_style, today)
+    if ry is None or ry >= cy:
+        return roster
+    try:
+        newer = adapter.fetch_roster(ref, label_for(season_style, cy))
+    except Exception as e:  # noqa: BLE001 - SourceUnavailable / ParseError / a 404: keep the default page
+        log.debug("no %s roster at %s: %s", cy, ref.school_slug, e)
+        return roster
+    if start_year(newer.season_label) != cy:
+        return roster
+    if len(newer.players) < NEWER_ROSTER_MIN_SHARE * len(roster.players):
+        return roster
+    return newer
+
+
 def fetch_team_pages(adapter, ref: TeamRef, season_style: str, today: date, *,
                      on_unavailable=None, on_roster=None) -> TeamPages:
     """Fetch the pages one analysis needs, choosing seasons the same way everywhere (research,
@@ -249,6 +275,7 @@ def fetch_team_pages(adapter, ref: TeamRef, season_style: str, today: date, *,
             raise
 
     roster = _get("roster", adapter.fetch_roster, ref)
+    roster = newer_season_roster(adapter, ref, season_style, today, roster)
     if on_roster:
         on_roster("roster", roster)
 
