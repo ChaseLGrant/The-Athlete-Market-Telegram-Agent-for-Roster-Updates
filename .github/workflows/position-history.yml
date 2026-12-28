@@ -1,0 +1,53 @@
+# Recruiting Insider Plus 2.0, Phase 1 (STAGING DESIGN, 2026-12-27). NOT ENABLED.
+#
+# Weekly, insert-only roster history + the position-by-class export the Insider Plus sender reads.
+#   1. snapshot-history: one compact row per team and roster season into roster_position_history for this week
+#      (ON CONFLICT nothing: rows are never updated or deleted).
+#   2. export-position-class: exports/position_class.json.gz (separate from exports/opportunities.json.gz).
+#
+# Production turn-on (needs Chase's OK, see insider-plus-2/STAGING_REPORT.md):
+#   - merge the store_roster fix first and let one nightly research pass run, so both seasons are in the DB;
+#   - the roster_position_history table is created by `python -m app.cli init-db` (create_all, additive only);
+#   - uncomment the schedule below once this file is on the default branch.
+# This workflow only runs by hand until then. On a non-default branch GitHub never runs its schedule anyway.
+name: Insider Plus 2.0 history + position export
+on:
+  # schedule:
+  #   - cron: "45 13 * * 0"   # Sundays 13:45 UTC (5:45 AM PST), after the nightly research, before the export
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insider-plus-position-history
+  cancel-in-progress: false
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL || secrets.DATA_BASE_URI }}
+      TEST_MODE: "false"
+      DRY_RUN: "true"
+      APP_TIMEZONE: America/Los_Angeles
+      ADMIN_PASSWORD: unused-in-jobs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Weekly history snapshot (insert-only)
+        run: python -m app.cli snapshot-history
+      - name: Position-by-class export
+        run: |
+          python -m app.cli export-position-class --out exports/position_class.json.gz
+          ls -la exports/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: position-class
+          path: exports/position_class.json.gz
+          retention-days: 14

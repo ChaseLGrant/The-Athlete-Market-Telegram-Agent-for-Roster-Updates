@@ -84,6 +84,10 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--days", type=int, default=14)
     eo = sub.add_parser("export-opportunities")
     eo.add_argument("--out", default="exports/opportunities.json")
+    pc = sub.add_parser("export-position-class")  # Insider Plus 2.0 (staging): position-by-class export
+    pc.add_argument("--out", default="exports/position_class.json.gz")
+    sh = sub.add_parser("snapshot-history")  # Insider Plus 2.0 (staging): weekly insert-only history rows
+    sh.add_argument("--week", help="any date in the week (default: this week, Monday UTC)")
     sub.add_parser("telegram-whoami")
     sub.add_parser("telegram-poll")
     wh = sub.add_parser("telegram-webhook")
@@ -114,6 +118,22 @@ def main(argv: list[str] | None = None) -> int:
         return export_posts(a.out, a.days)
     if a.cmd == "export-opportunities":
         return export_opportunities(a.out)
+    if a.cmd == "export-position-class":
+        from app.pipeline.history import export_position_class
+
+        with session_scope() as s:
+            n = export_position_class(s, a.out)
+        print(f"position-class export: {n} teams -> {a.out}")
+        return 0
+    if a.cmd == "snapshot-history":
+        from datetime import date as _date
+
+        from app.pipeline.history import snapshot_history
+
+        with session_scope() as s:
+            c = snapshot_history(s, _date.fromisoformat(a.week) if a.week else None)
+        print(f"roster_position_history: {c}")
+        return 0
     if a.cmd == "refresh-directory":
         from app.collectors.base import SourceUnavailable
         from app.pipeline.directory import refresh_directory
