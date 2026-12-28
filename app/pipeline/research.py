@@ -132,6 +132,25 @@ def _season(session: Session, sport: str, label: str) -> Season:
     return s
 
 
+def _prune_roster_entries(session: Session, team: Team, season: Season) -> None:
+    same = select(RosterSnapshot.id).where(RosterSnapshot.team_id == team.id,
+                                          RosterSnapshot.season_id == season.id)
+    session.execute(delete(RosterEntry).where(RosterEntry.snapshot_id.in_(same)))
+    if season.start_year:
+        old_seasons = select(Season.id).where(Season.sport == team.sport, Season.start_year < season.start_year - 1)
+        old = select(RosterSnapshot.id).where(RosterSnapshot.team_id == team.id,
+                                             RosterSnapshot.season_id.in_(old_seasons))
+        session.execute(delete(RosterEntry).where(RosterEntry.snapshot_id.in_(old)))
+
+
+def _prune_stats(session: Session, team: Team, season: Season) -> None:
+    session.execute(delete(PlayerStat).where(PlayerStat.team_id == team.id, PlayerStat.season_id == season.id))
+    if season.start_year:
+        old_seasons = select(Season.id).where(Season.sport == team.sport, Season.start_year < season.start_year - 1)
+        session.execute(delete(PlayerStat).where(PlayerStat.team_id == team.id,
+                                                 PlayerStat.season_id.in_(old_seasons)))
+
+
 # ----------------------------------------------------------------- storage
 def _store_source(session: Session, team: Team, rec: SourceRecord) -> Source:
     src = Source(team_id=team.id, url=rec.url, kind=rec.kind, tier=rec.tier, title=rec.title,
@@ -163,10 +182,12 @@ def _get_player(session: Session, team: Team, name: str, site_id: str | None) ->
 def store_roster(session: Session, team: Team, roster: RawRoster, src: Source) -> RosterSnapshot:
     season = _season(session, team.sport, roster.season_label or "unknown")
     if roster.players:
-        # Keep only the newest roster per team: nothing reads old entries back (scoring uses the fresh page),
-        # and keeping every nightly copy filled the database. Snapshot rows (small) stay for history/status.
-        old_ids = select(RosterSnapshot.id).where(RosterSnapshot.team_id == team.id)
-        session.execute(delete(RosterEntry).where(RosterEntry.snapshot_id.in_(old_ids)))
+        # Keep the newest roster PER SEASON for the current and the previous season (Insider Plus 2.0, staging
+        # 2026-12-27). Before this, saving the stats-season roster right after the posted current-season roster
+        # deleted the current one, so the database never held the roster families see. Older copies of the same
+        # season and seasons more than one back are still deleted, so size stays at about two copies per team.
+        # Snapshot rows (small) stay for history/status; weekly summaries live in roster_position_history.
+        _prune_roster_entries(session, team, season)
     snap = RosterSnapshot(team_id=team.id, season_id=season.id, source_id=src.id, player_count=len(roster.players))
     session.add(snap)
     session.flush()
@@ -191,8 +212,8 @@ def store_stats(session: Session, team: Team, stats: RawStats, src: Source) -> i
     normalize = get_sport(team.sport).module.normalize_stats
     season = _season(session, team.sport, stats.season_label)
     if any(stats.tables.values()):
-        # Keep only the newest stats per team (same reason as store_roster).
-        session.execute(delete(PlayerStat).where(PlayerStat.team_id == team.id))
+        # Newest stats per team per season, current + previous season only (same rule as store_roster).
+        _prune_stats(session, team, season)
     n = 0
     for kind, rows in stats.tables.items():
         for row in rows:

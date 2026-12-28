@@ -302,3 +302,24 @@ class EventLog(Base):
     entity_id: Mapped[int | None] = mapped_column(Integer)
     message: Mapped[str] = mapped_column(Text)
     data: Mapped[dict] = mapped_column(JSONType, default=dict)
+
+
+class RosterPositionHistory(Base):
+    """Insider Plus 2.0 (staging 2026-12-27): one small weekly summary per team and roster season, never updated
+    or deleted, so historical roster sizes and position-by-class turnover accumulate from now on.
+
+    summary = {"players": n, "positioned": n, "groups": {group: {class_year: [players, newcomers, usage]}},
+               "usage_label": str}. ~1 KB per row, ~3,850 rows a week for the Phase 1 sports."""
+    __tablename__ = "roster_position_history"
+    __table_args__ = (UniqueConstraint("week_start", "team_id", "roster_season"),)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    week_start: Mapped[date] = mapped_column(Date, index=True)
+    team_id: Mapped[int] = mapped_column(ForeignKey("teams.id", ondelete="CASCADE"), index=True)
+    sport: Mapped[str] = mapped_column(String(40), index=True)
+    school_slug: Mapped[str] = mapped_column(String(160))
+    roster_season: Mapped[str] = mapped_column(String(20))
+    source_url: Mapped[str | None] = mapped_column(Text, nullable=True)
+    roster_checked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    player_count: Mapped[int] = mapped_column(Integer, default=0)
+    summary: Mapped[dict] = mapped_column(JSONType)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
